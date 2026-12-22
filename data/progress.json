@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-22T05:20:00+01:00",
+ "updated": "2026-12-22T06:00:00+01:00",
  "exams": [
+  {
+   "name": "Seminar package ready",
+   "course": "SEM",
+   "date": "2027-01-30",
+   "note": "your own deadline"
+  },
   {
    "name": "Seminar talk",
    "course": "SEM",
@@ -16,15 +22,10 @@
    "course": "MMDS",
    "date": "2027-02-16",
    "note": "date to be confirmed"
-  },
-  {
-   "name": "Literature review",
-   "course": "SEM",
-   "date": "2027-03-01"
   }
  ],
  "papers": {
-  "found": 36,
+  "found": 38,
   "screened": 0,
   "read": 0,
   "verified": 0,
@@ -35,26 +36,38 @@
  "gates": [
   {
    "date": "2027-01-03",
-   "title": "Foundations",
-   "test": "Diagnostic retake at 80% or more; about 35 papers screened",
+   "title": "Baseline found",
+   "test": "Warm-up finished and baseline check taken. No pass mark.",
    "state": "open"
   },
   {
    "date": "2027-01-24",
-   "title": "First mocks",
-   "test": "60% or more in both; 25 papers read",
+   "title": "Reading done",
+   "test": "25 papers read, judged and defended. Algorithms topics up to matching passed.",
    "state": "open"
   },
   {
-   "date": "2027-01-31",
+   "date": "2027-01-30",
+   "title": "Seminar locked",
+   "test": "Review, spreadsheet, mind map and slides complete. First maths mock at 60% or more.",
+   "state": "open"
+  },
+  {
+   "date": "2027-02-06",
    "title": "Exam level",
-   "test": "75% or more in both; slides uploaded",
+   "test": "75% or more in both subjects.",
    "state": "open"
   },
   {
-   "date": "2027-02-09",
-   "title": "Ready",
-   "test": "85% or more twice in a row",
+   "date": "2027-02-10",
+   "title": "Algorithms ready",
+   "test": "85% or more twice in a row.",
+   "state": "open"
+  },
+  {
+   "date": "2027-02-15",
+   "title": "Maths ready",
+   "test": "85% or more twice in a row.",
    "state": "open"
   }
  ],
@@ -67,6 +80,10 @@
   {
    "date": "2026-12-22",
    "text": "Library added: 36 candidate papers and resources for every topic."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Gentler start: ten warm-up sessions, then a baseline check on 3 January. Seminar package moved to 30 January."
   }
  ],
  "tasks": [
@@ -75,8 +92,8 @@
    "course": "ADE",
    "group": "P",
    "title": "Proof techniques and induction",
-   "hours": 4,
-   "due": "2026-12-24",
+   "hours": 3,
+   "due": "2026-12-27",
    "level": 0
   },
   {
@@ -84,8 +101,8 @@
    "course": "ADE",
    "group": "P",
    "title": "Big-O and recurrences",
-   "hours": 4,
-   "due": "2026-12-26",
+   "hours": 3,
+   "due": "2026-12-30",
    "level": 0
   },
   {
@@ -94,7 +111,7 @@
    "group": "P",
    "title": "Graph basics and pseudocode",
    "hours": 3,
-   "due": "2026-12-27",
+   "due": "2027-01-02",
    "level": 0
   },
   {
@@ -102,8 +119,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Stable matching",
-   "hours": 5,
-   "due": "2026-12-28",
+   "hours": 4,
+   "due": "2027-01-05",
    "level": 0
   },
   {
@@ -111,8 +128,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Greedy algorithms",
-   "hours": 5,
-   "due": "2026-12-29",
+   "hours": 4,
+   "due": "2027-01-07",
    "level": 0
   },
   {
@@ -120,8 +137,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Recursive algorithm analysis",
-   "hours": 4,
-   "due": "2026-12-30",
+   "hours": 3,
+   "due": "2027-01-08",
    "level": 0
   },
   {
@@ -129,8 +146,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Divide and conquer",
-   "hours": 5,
-   "due": "2026-12-31",
+   "hours": 4,
+   "due": "2027-01-10",
    "level": 0
   },
   {
@@ -138,8 +155,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Sorting",
-   "hours": 4,
-   "due": "2027-01-02",
+   "hours": 3,
+   "due": "2027-01-11",
    "level": 0
   },
   {
@@ -147,8 +164,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Dictionaries and search",
-   "hours": 6,
-   "due": "2027-01-04",
+   "hours": 5,
+   "due": "2027-01-13",
    "level": 0
   },
   {
@@ -156,8 +173,8 @@
    "course": "ADE",
    "group": "T",
    "title": "LCA and range minimum",
-   "hours": 5,
-   "due": "2027-01-06",
+   "hours": 4,
+   "due": "2027-01-14",
    "level": 0
   },
   {
@@ -165,8 +182,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Dynamic programming on strings",
-   "hours": 7,
-   "due": "2027-01-08",
+   "hours": 6,
+   "due": "2027-01-17",
    "level": 0
   },
   {
@@ -174,8 +191,8 @@
    "course": "ADE",
    "group": "T",
    "title": "BFS and DFS",
-   "hours": 5,
-   "due": "2027-01-10",
+   "hours": 4,
+   "due": "2027-01-18",
    "level": 0
   },
   {
@@ -183,8 +200,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Shortest paths and tree DP",
-   "hours": 7,
-   "due": "2027-01-12",
+   "hours": 6,
+   "due": "2027-01-20",
    "level": 0
   },
   {
@@ -192,8 +209,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Maximum flow",
-   "hours": 7,
-   "due": "2027-01-15",
+   "hours": 6,
+   "due": "2027-01-23",
    "level": 0
   },
   {
@@ -201,8 +218,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Bipartite matching",
-   "hours": 5,
-   "due": "2027-01-17",
+   "hours": 4,
+   "due": "2027-01-24",
    "level": 0
   },
   {
@@ -210,8 +227,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Reductions",
-   "hours": 6,
-   "due": "2027-01-19",
+   "hours": 5,
+   "due": "2027-01-26",
    "level": 0
   },
   {
@@ -219,8 +236,8 @@
    "course": "ADE",
    "group": "T",
    "title": "ER model, relational algebra, SQL",
-   "hours": 9,
-   "due": "2027-01-22",
+   "hours": 7,
+   "due": "2027-01-29",
    "level": 0
   },
   {
@@ -228,8 +245,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Data mining and ML basics",
-   "hours": 5,
-   "due": "2027-01-24",
+   "hours": 4,
+   "due": "2027-02-02",
    "level": 0
   },
   {
@@ -237,8 +254,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Data profiling and cleaning",
-   "hours": 5,
-   "due": "2027-01-27",
+   "hours": 4,
+   "due": "2027-02-03",
    "level": 0
   },
   {
@@ -246,8 +263,8 @@
    "course": "ADE",
    "group": "T",
    "title": "String matching",
-   "hours": 4,
-   "due": "2027-01-29",
+   "hours": 3,
+   "due": "2027-02-04",
    "level": 0
   },
   {
@@ -255,8 +272,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Schema and entity matching",
-   "hours": 6,
-   "due": "2027-02-02",
+   "hours": 5,
+   "due": "2027-02-05",
    "level": 0
   },
   {
@@ -264,8 +281,8 @@
    "course": "ADE",
    "group": "T",
    "title": "Data integration and synthesis",
-   "hours": 5,
-   "due": "2027-02-05",
+   "hours": 4,
+   "due": "2027-02-06",
    "level": 0
   },
   {
@@ -273,8 +290,8 @@
    "course": "ADE",
    "group": "M",
    "title": "Mock 1: algorithms",
-   "hours": 5,
-   "due": "2027-01-17",
+   "hours": 4,
+   "due": "2027-02-03",
    "level": 0
   },
   {
@@ -283,7 +300,7 @@
    "group": "M",
    "title": "Mock 2: both halves",
    "hours": 5,
-   "due": "2027-01-30",
+   "due": "2027-02-06",
    "level": 0
   },
   {
@@ -291,8 +308,8 @@
    "course": "ADE",
    "group": "M",
    "title": "Mock 3: both halves",
-   "hours": 6,
-   "due": "2027-02-06",
+   "hours": 5,
+   "due": "2027-02-08",
    "level": 0
   },
   {
@@ -300,7 +317,7 @@
    "course": "ADE",
    "group": "M",
    "title": "Mock 4: full exam conditions",
-   "hours": 6,
+   "hours": 5,
    "due": "2027-02-09",
    "level": 0
   },
@@ -309,7 +326,7 @@
    "course": "ADE",
    "group": "M",
    "title": "Weak-spot revision",
-   "hours": 14,
+   "hours": 8,
    "due": "2027-02-10",
    "level": 0
   },
@@ -318,8 +335,8 @@
    "course": "MMDS",
    "group": "P",
    "title": "Vectors, matrices, inner products",
-   "hours": 5,
-   "due": "2026-12-24",
+   "hours": 3,
+   "due": "2026-12-28",
    "level": 0
   },
   {
@@ -327,8 +344,8 @@
    "course": "MMDS",
    "group": "P",
    "title": "Eigenvalues and spectral theorem",
-   "hours": 5,
-   "due": "2026-12-26",
+   "hours": 3,
+   "due": "2026-12-31",
    "level": 0
   },
   {
@@ -336,8 +353,8 @@
    "course": "MMDS",
    "group": "P",
    "title": "Gradients, Hessians, covariance",
-   "hours": 4,
-   "due": "2026-12-27",
+   "hours": 3,
+   "due": "2027-01-02",
    "level": 0
   },
   {
@@ -345,8 +362,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Orthogonal projections",
-   "hours": 7,
-   "due": "2026-12-30",
+   "hours": 5,
+   "due": "2027-01-05",
    "level": 0
   },
   {
@@ -354,8 +371,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Principal component analysis",
-   "hours": 9,
-   "due": "2027-01-02",
+   "hours": 7,
+   "due": "2027-01-08",
    "level": 0
   },
   {
@@ -363,8 +380,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Singular value decomposition",
-   "hours": 10,
-   "due": "2027-01-06",
+   "hours": 8,
+   "due": "2027-01-11",
    "level": 0
   },
   {
@@ -372,8 +389,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Affine least squares",
-   "hours": 6,
-   "due": "2027-01-08",
+   "hours": 4,
+   "due": "2027-01-13",
    "level": 0
   },
   {
@@ -381,8 +398,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "General bases and pseudoinverse",
-   "hours": 9,
-   "due": "2027-01-11",
+   "hours": 7,
+   "due": "2027-01-16",
    "level": 0
   },
   {
@@ -390,8 +407,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "QR and practical aspects",
-   "hours": 5,
-   "due": "2027-01-13",
+   "hours": 3,
+   "due": "2027-01-17",
    "level": 0
   },
   {
@@ -399,8 +416,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Convex functions",
-   "hours": 8,
-   "due": "2027-01-16",
+   "hours": 6,
+   "due": "2027-01-20",
    "level": 0
   },
   {
@@ -408,8 +425,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Gradient descent",
-   "hours": 8,
-   "due": "2027-01-19",
+   "hours": 6,
+   "due": "2027-01-23",
    "level": 0
   },
   {
@@ -417,7 +434,7 @@
    "course": "MMDS",
    "group": "T",
    "title": "Subgradient descent",
-   "hours": 7,
+   "hours": 5,
    "due": "2027-01-26",
    "level": 0
   },
@@ -426,7 +443,7 @@
    "course": "MMDS",
    "group": "T",
    "title": "Stochastic gradient descent",
-   "hours": 7,
+   "hours": 5,
    "due": "2027-01-29",
    "level": 0
   },
@@ -435,8 +452,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Hard-margin SVM",
-   "hours": 7,
-   "due": "2027-02-01",
+   "hours": 5,
+   "due": "2027-02-02",
    "level": 0
   },
   {
@@ -444,8 +461,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Soft-margin SVM",
-   "hours": 7,
-   "due": "2027-02-03",
+   "hours": 5,
+   "due": "2027-02-04",
    "level": 0
   },
   {
@@ -453,7 +470,7 @@
    "course": "MMDS",
    "group": "T",
    "title": "Kernel methods",
-   "hours": 8,
+   "hours": 6,
    "due": "2027-02-06",
    "level": 0
   },
@@ -462,8 +479,8 @@
    "course": "MMDS",
    "group": "T",
    "title": "Multiclass problems",
-   "hours": 3,
-   "due": "2027-02-06",
+   "hours": 2,
+   "due": "2027-02-07",
    "level": 0
   },
   {
@@ -471,8 +488,8 @@
    "course": "MMDS",
    "group": "M",
    "title": "Mock 1: chapters 1 and 2",
-   "hours": 5,
-   "due": "2027-01-24",
+   "hours": 4,
+   "due": "2027-01-25",
    "level": 0
   },
   {
@@ -481,7 +498,7 @@
    "group": "M",
    "title": "Mock 2: chapters 1 to 3",
    "hours": 5,
-   "due": "2027-01-31",
+   "due": "2027-02-05",
    "level": 0
   },
   {
@@ -489,8 +506,8 @@
    "course": "MMDS",
    "group": "M",
    "title": "Mock 3: full scope",
-   "hours": 6,
-   "due": "2027-02-07",
+   "hours": 5,
+   "due": "2027-02-12",
    "level": 0
   },
   {
@@ -498,8 +515,8 @@
    "course": "MMDS",
    "group": "M",
    "title": "Mock 4: full exam conditions",
-   "hours": 7,
-   "due": "2027-02-13",
+   "hours": 5,
+   "due": "2027-02-14",
    "level": 0
   },
   {
@@ -507,7 +524,7 @@
    "course": "MMDS",
    "group": "M",
    "title": "Weak-spot revision",
-   "hours": 14,
+   "hours": 10,
    "due": "2027-02-15",
    "level": 0
   },
@@ -516,8 +533,8 @@
    "course": "SEM",
    "group": "S",
    "title": "Research questions and criteria",
-   "hours": 4,
-   "due": "2026-12-24",
+   "hours": 3,
+   "due": "2027-01-05",
    "level": 0
   },
   {
@@ -525,8 +542,8 @@
    "course": "SEM",
    "group": "S",
    "title": "Search log in three databases",
-   "hours": 7,
-   "due": "2026-12-28",
+   "hours": 5,
+   "due": "2027-01-07",
    "level": 0
   },
   {
@@ -534,17 +551,17 @@
    "course": "SEM",
    "group": "S",
    "title": "Screen to about 35 papers",
-   "hours": 7,
-   "due": "2027-01-03",
+   "hours": 5,
+   "due": "2027-01-09",
    "level": 0
   },
   {
    "id": "SEM-S4",
    "course": "SEM",
    "group": "S",
-   "title": "Read and extract first 12 papers",
-   "hours": 14,
-   "due": "2027-01-08",
+   "title": "Read and judge the first 12 papers",
+   "hours": 12,
+   "due": "2027-01-13",
    "level": 0
   },
   {
@@ -553,16 +570,16 @@
    "group": "S",
    "title": "Supervisor meeting",
    "hours": 2,
-   "due": "2027-01-11",
+   "due": "2027-01-15",
    "level": 0
   },
   {
    "id": "SEM-S6",
    "course": "SEM",
    "group": "S",
-   "title": "Read and extract 25+ papers",
-   "hours": 15,
-   "due": "2027-01-20",
+   "title": "Read and judge 25+ papers",
+   "hours": 13,
+   "due": "2027-01-21",
    "level": 0
   },
   {
@@ -570,7 +587,7 @@
    "course": "SEM",
    "group": "S",
    "title": "Comparison tables and mind map",
-   "hours": 8,
+   "hours": 7,
    "due": "2027-01-22",
    "level": 0
   },
@@ -579,17 +596,17 @@
    "course": "SEM",
    "group": "S",
    "title": "Slides, first version",
-   "hours": 9,
-   "due": "2027-01-26",
+   "hours": 7,
+   "due": "2027-01-28",
    "level": 0
   },
   {
    "id": "SEM-S9",
    "course": "SEM",
    "group": "S",
-   "title": "Three timed rehearsals",
-   "hours": 6,
-   "due": "2027-01-28",
+   "title": "Rehearsals and defence drill",
+   "hours": 5,
+   "due": "2027-01-31",
    "level": 0
   },
   {
@@ -614,9 +631,9 @@
    "id": "SEM-S12",
    "course": "SEM",
    "group": "S",
-   "title": "My own full draft",
-   "hours": 26,
-   "due": "2027-02-20",
+   "title": "Draft: comparison, discussion, conclusion",
+   "hours": 11,
+   "due": "2027-01-27",
    "level": 0
   },
   {
@@ -624,17 +641,35 @@
    "course": "SEM",
    "group": "S",
    "title": "Citation and claim audit",
-   "hours": 7,
-   "due": "2027-02-24",
+   "hours": 4,
+   "due": "2027-01-29",
    "level": 0
   },
   {
    "id": "SEM-S14",
    "course": "SEM",
    "group": "S",
-   "title": "Submit the ZIP",
-   "hours": 3,
-   "due": "2027-02-27",
+   "title": "Complete package ready to submit",
+   "hours": 2,
+   "due": "2027-01-30",
+   "level": 0
+  },
+  {
+   "id": "SEM-S15",
+   "course": "SEM",
+   "group": "S",
+   "title": "Optional polish after the exams",
+   "hours": 6,
+   "due": "2027-02-24",
+   "level": 0
+  },
+  {
+   "id": "SEM-S16",
+   "course": "SEM",
+   "group": "S",
+   "title": "Draft: search method and background",
+   "hours": 7,
+   "due": "2027-01-10",
    "level": 0
   },
   {
@@ -672,6 +707,78 @@
    "hours": 0.5,
    "due": "2027-01-22",
    "level": 0
+  }
+ ],
+ "warmup": [
+  {
+   "id": "w1",
+   "date": "2026-12-22",
+   "title": "Sets, sums and logarithms",
+   "course": "ADE",
+   "topic": "ADE-P2"
+  },
+  {
+   "id": "w2",
+   "date": "2026-12-23",
+   "title": "Vectors, length and angle",
+   "course": "MMDS",
+   "topic": "MMDS-P1"
+  },
+  {
+   "id": "w3",
+   "date": "2026-12-24",
+   "title": "How a proof works",
+   "course": "ADE",
+   "topic": "ADE-P1"
+  },
+  {
+   "id": "w4",
+   "date": "2026-12-26",
+   "title": "Induction",
+   "course": "ADE",
+   "topic": "ADE-P1"
+  },
+  {
+   "id": "w5",
+   "date": "2026-12-27",
+   "title": "Matrices as machines",
+   "course": "MMDS",
+   "topic": "MMDS-P1"
+  },
+  {
+   "id": "w6",
+   "date": "2026-12-28",
+   "title": "Counting steps and Big-O",
+   "course": "ADE",
+   "topic": "ADE-P2"
+  },
+  {
+   "id": "w7",
+   "date": "2026-12-29",
+   "title": "Shadows: projecting onto a line",
+   "course": "MMDS",
+   "topic": "MMDS-P1"
+  },
+  {
+   "id": "w8",
+   "date": "2026-12-30",
+   "title": "Recursion and recurrences",
+   "course": "ADE",
+   "topic": "ADE-P2"
+  },
+  {
+   "id": "w9",
+   "date": "2026-12-31",
+   "title": "Eigenvalues",
+   "course": "MMDS",
+   "topic": "MMDS-P2"
+  },
+  {
+   "id": "w10",
+   "date": "2027-01-02",
+   "title": "Graphs, and slopes in many directions",
+   "course": "ADE",
+   "topic": "ADE-P3"
   }
  ]
 }
