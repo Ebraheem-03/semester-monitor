@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:00:00+01:00",
+ "updated": "2026-12-22T17:30:00+01:00",
  "exams": [
   {
    "name": "Seminar package ready",
@@ -41,21 +41,27 @@
    "state": "open"
   },
   {
+   "date": "2027-01-11",
+   "title": "Ready for class",
+   "test": "You can follow the maths and data engineering classes, and you have tried Sheet 10.",
+   "state": "open"
+  },
+  {
    "date": "2027-01-24",
-   "title": "Reading done",
-   "test": "25 papers read, judged and defended. Algorithms topics up to matching passed.",
+   "title": "Halfway through the backlog",
+   "test": "Algorithms passed up to BFS and DFS. 25 papers read, judged and defended.",
    "state": "open"
   },
   {
    "date": "2027-01-30",
    "title": "Seminar locked",
-   "test": "Review, spreadsheet, mind map and slides complete. First maths mock at 60% or more.",
+   "test": "Review, spreadsheet, mind map and slides complete.",
    "state": "open"
   },
   {
-   "date": "2027-02-06",
-   "title": "Exam level",
-   "test": "75% or more in both subjects.",
+   "date": "2027-02-07",
+   "title": "First mocks",
+   "test": "60% or more in both subjects. If not, decide together where the last hours go.",
    "state": "open"
   },
   {
@@ -84,6 +90,10 @@
   {
    "date": "2026-12-22",
    "text": "Gentler start: ten warm-up sessions, then a baseline check on 3 January. Seminar package moved to 30 January."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Regular classes from January. New order: first the topics the classes are on now, then the backlog. Course material added."
   }
  ],
  "tasks": [
@@ -120,7 +130,7 @@
    "group": "T",
    "title": "Stable matching",
    "hours": 4,
-   "due": "2027-01-05",
+   "due": "2027-01-12",
    "level": 0
   },
   {
@@ -129,7 +139,7 @@
    "group": "T",
    "title": "Greedy algorithms",
    "hours": 4,
-   "due": "2027-01-07",
+   "due": "2027-01-13",
    "level": 0
   },
   {
@@ -138,7 +148,7 @@
    "group": "T",
    "title": "Recursive algorithm analysis",
    "hours": 3,
-   "due": "2027-01-08",
+   "due": "2027-01-14",
    "level": 0
   },
   {
@@ -147,7 +157,7 @@
    "group": "T",
    "title": "Divide and conquer",
    "hours": 4,
-   "due": "2027-01-10",
+   "due": "2027-01-16",
    "level": 0
   },
   {
@@ -156,7 +166,7 @@
    "group": "T",
    "title": "Sorting",
    "hours": 3,
-   "due": "2027-01-11",
+   "due": "2027-01-17",
    "level": 0
   },
   {
@@ -165,7 +175,7 @@
    "group": "T",
    "title": "Dictionaries and search",
    "hours": 5,
-   "due": "2027-01-13",
+   "due": "2027-01-19",
    "level": 0
   },
   {
@@ -174,7 +184,7 @@
    "group": "T",
    "title": "LCA and range minimum",
    "hours": 4,
-   "due": "2027-01-14",
+   "due": "2027-01-20",
    "level": 0
   },
   {
@@ -183,7 +193,7 @@
    "group": "T",
    "title": "Dynamic programming on strings",
    "hours": 6,
-   "due": "2027-01-17",
+   "due": "2027-01-23",
    "level": 0
   },
   {
@@ -192,7 +202,7 @@
    "group": "T",
    "title": "BFS and DFS",
    "hours": 4,
-   "due": "2027-01-18",
+   "due": "2027-01-24",
    "level": 0
   },
   {
@@ -201,7 +211,7 @@
    "group": "T",
    "title": "Shortest paths and tree DP",
    "hours": 6,
-   "due": "2027-01-20",
+   "due": "2027-01-27",
    "level": 0
   },
   {
@@ -210,7 +220,7 @@
    "group": "T",
    "title": "Maximum flow",
    "hours": 6,
-   "due": "2027-01-23",
+   "due": "2027-01-31",
    "level": 0
   },
   {
@@ -219,7 +229,7 @@
    "group": "T",
    "title": "Bipartite matching",
    "hours": 4,
-   "due": "2027-01-24",
+   "due": "2027-02-03",
    "level": 0
   },
   {
@@ -228,7 +238,7 @@
    "group": "T",
    "title": "Reductions",
    "hours": 5,
-   "due": "2027-01-26",
+   "due": "2027-02-04",
    "level": 0
   },
   {
@@ -237,7 +247,7 @@
    "group": "T",
    "title": "ER model, relational algebra, SQL",
    "hours": 7,
-   "due": "2027-01-29",
+   "due": "2027-01-06",
    "level": 0
   },
   {
@@ -246,7 +256,7 @@
    "group": "T",
    "title": "Data mining and ML basics",
    "hours": 4,
-   "due": "2027-02-02",
+   "due": "2027-01-10",
    "level": 0
   },
   {
@@ -255,7 +265,7 @@
    "group": "T",
    "title": "Data profiling and cleaning",
    "hours": 4,
-   "due": "2027-02-03",
+   "due": "2027-01-15",
    "level": 0
   },
   {
@@ -264,7 +274,7 @@
    "group": "T",
    "title": "String matching",
    "hours": 3,
-   "due": "2027-02-04",
+   "due": "2027-01-22",
    "level": 0
   },
   {
@@ -273,7 +283,7 @@
    "group": "T",
    "title": "Schema and entity matching",
    "hours": 5,
-   "due": "2027-02-05",
+   "due": "2027-01-29",
    "level": 0
   },
   {
@@ -282,7 +292,7 @@
    "group": "T",
    "title": "Data integration and synthesis",
    "hours": 4,
-   "due": "2027-02-06",
+   "due": "2027-02-05",
    "level": 0
   },
   {
@@ -291,7 +301,7 @@
    "group": "M",
    "title": "Mock 1: algorithms",
    "hours": 4,
-   "due": "2027-02-03",
+   "due": "2027-02-05",
    "level": 0
   },
   {
@@ -300,7 +310,7 @@
    "group": "M",
    "title": "Mock 2: both halves",
    "hours": 5,
-   "due": "2027-02-06",
+   "due": "2027-02-07",
    "level": 0
   },
   {
@@ -363,7 +373,7 @@
    "group": "T",
    "title": "Orthogonal projections",
    "hours": 5,
-   "due": "2027-01-05",
+   "due": "2027-01-04",
    "level": 0
   },
   {
@@ -372,7 +382,7 @@
    "group": "T",
    "title": "Principal component analysis",
    "hours": 7,
-   "due": "2027-01-08",
+   "due": "2027-01-17",
    "level": 0
   },
   {
@@ -381,7 +391,7 @@
    "group": "T",
    "title": "Singular value decomposition",
    "hours": 8,
-   "due": "2027-01-11",
+   "due": "2027-01-24",
    "level": 0
   },
   {
@@ -390,7 +400,7 @@
    "group": "T",
    "title": "Affine least squares",
    "hours": 4,
-   "due": "2027-01-13",
+   "due": "2027-01-31",
    "level": 0
   },
   {
@@ -399,7 +409,7 @@
    "group": "T",
    "title": "General bases and pseudoinverse",
    "hours": 7,
-   "due": "2027-01-16",
+   "due": "2027-02-06",
    "level": 0
   },
   {
@@ -408,7 +418,7 @@
    "group": "T",
    "title": "QR and practical aspects",
    "hours": 3,
-   "due": "2027-01-17",
+   "due": "2027-02-07",
    "level": 0
   },
   {
@@ -417,7 +427,7 @@
    "group": "T",
    "title": "Convex functions",
    "hours": 6,
-   "due": "2027-01-20",
+   "due": "2027-01-06",
    "level": 0
   },
   {
@@ -426,7 +436,7 @@
    "group": "T",
    "title": "Gradient descent",
    "hours": 6,
-   "due": "2027-01-23",
+   "due": "2027-01-08",
    "level": 0
   },
   {
@@ -435,7 +445,7 @@
    "group": "T",
    "title": "Subgradient descent",
    "hours": 5,
-   "due": "2027-01-26",
+   "due": "2027-01-11",
    "level": 0
   },
   {
@@ -444,7 +454,7 @@
    "group": "T",
    "title": "Stochastic gradient descent",
    "hours": 5,
-   "due": "2027-01-29",
+   "due": "2027-01-15",
    "level": 0
   },
   {
@@ -453,7 +463,7 @@
    "group": "T",
    "title": "Hard-margin SVM",
    "hours": 5,
-   "due": "2027-02-02",
+   "due": "2027-01-22",
    "level": 0
   },
   {
@@ -462,7 +472,7 @@
    "group": "T",
    "title": "Soft-margin SVM",
    "hours": 5,
-   "due": "2027-02-04",
+   "due": "2027-01-29",
    "level": 0
   },
   {
@@ -471,7 +481,7 @@
    "group": "T",
    "title": "Kernel methods",
    "hours": 6,
-   "due": "2027-02-06",
+   "due": "2027-02-04",
    "level": 0
   },
   {
@@ -480,7 +490,7 @@
    "group": "T",
    "title": "Multiclass problems",
    "hours": 2,
-   "due": "2027-02-07",
+   "due": "2027-02-05",
    "level": 0
   },
   {
@@ -489,7 +499,7 @@
    "group": "M",
    "title": "Mock 1: chapters 1 and 2",
    "hours": 4,
-   "due": "2027-01-25",
+   "due": "2027-02-07",
    "level": 0
   },
   {
@@ -498,7 +508,7 @@
    "group": "M",
    "title": "Mock 2: chapters 1 to 3",
    "hours": 5,
-   "due": "2027-02-05",
+   "due": "2027-02-12",
    "level": 0
   },
   {
@@ -507,7 +517,7 @@
    "group": "M",
    "title": "Mock 3: full scope",
    "hours": 5,
-   "due": "2027-02-12",
+   "due": "2027-02-13",
    "level": 0
   },
   {
@@ -779,6 +789,268 @@
    "title": "Graphs, and slopes in many directions",
    "course": "ADE",
    "topic": "ADE-P3"
+  }
+ ],
+ "classes": [
+  {
+   "id": "ade-12-23-10",
+   "date": "2026-12-23",
+   "time": "10:00",
+   "end": "11:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T15",
+   "prep": "Go to listen and to meet people. Ask about the sheet groups."
+  },
+  {
+   "id": "ade-01-07-14",
+   "date": "2027-01-07",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T14",
+   "prep": "Slides of lectures 17 and 18 read"
+  },
+  {
+   "id": "mmds-01-11-14",
+   "date": "2027-01-11",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T10",
+   "prep": "Notes sections 3.1 to 3.4 read"
+  },
+  {
+   "id": "mmds-01-12-12",
+   "date": "2027-01-12",
+   "time": "12:15",
+   "end": "13:45",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T10",
+   "prep": "Monday's notes reread"
+  },
+  {
+   "id": "mmds-01-12-17",
+   "date": "2027-01-12",
+   "time": "17:30",
+   "end": "19:00",
+   "course": "MMDS",
+   "kind": "Exercise class",
+   "topic": "MMDS-T9",
+   "prep": "Sheet 10 tried on paper"
+  },
+  {
+   "id": "ade-01-13-10",
+   "date": "2027-01-13",
+   "time": "10:00",
+   "end": "11:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T16",
+   "prep": "Last lecture reread"
+  },
+  {
+   "id": "ade-01-14-14",
+   "date": "2027-01-14",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T16",
+   "prep": "Wednesday's slides reread"
+  },
+  {
+   "id": "ade-01-14-15",
+   "date": "2027-01-14",
+   "time": "15:45",
+   "end": "17:15",
+   "course": "ADE",
+   "kind": "Exercise class",
+   "topic": "ADE-T16",
+   "prep": "Current sheet tried on paper"
+  },
+  {
+   "id": "mmds-01-18-14",
+   "date": "2027-01-18",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T11",
+   "prep": "Next section of the notes skimmed, two questions written down"
+  },
+  {
+   "id": "mmds-01-19-12",
+   "date": "2027-01-19",
+   "time": "12:15",
+   "end": "13:45",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T11",
+   "prep": "Monday's notes reread"
+  },
+  {
+   "id": "mmds-01-19-17",
+   "date": "2027-01-19",
+   "time": "17:30",
+   "end": "19:00",
+   "course": "MMDS",
+   "kind": "Exercise class",
+   "topic": "MMDS-T11",
+   "prep": "New sheet tried on paper"
+  },
+  {
+   "id": "ade-01-20-10",
+   "date": "2027-01-20",
+   "time": "10:00",
+   "end": "11:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T17",
+   "prep": "Last lecture reread"
+  },
+  {
+   "id": "ade-01-21-14",
+   "date": "2027-01-21",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T17",
+   "prep": "Wednesday's slides reread"
+  },
+  {
+   "id": "ade-01-21-15",
+   "date": "2027-01-21",
+   "time": "15:45",
+   "end": "17:15",
+   "course": "ADE",
+   "kind": "Exercise class",
+   "topic": "ADE-T17",
+   "prep": "Current sheet tried on paper"
+  },
+  {
+   "id": "mmds-01-25-14",
+   "date": "2027-01-25",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T12",
+   "prep": "Next section of the notes skimmed, two questions written down"
+  },
+  {
+   "id": "mmds-01-26-12",
+   "date": "2027-01-26",
+   "time": "12:15",
+   "end": "13:45",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T12",
+   "prep": "Monday's notes reread"
+  },
+  {
+   "id": "mmds-01-26-17",
+   "date": "2027-01-26",
+   "time": "17:30",
+   "end": "19:00",
+   "course": "MMDS",
+   "kind": "Exercise class",
+   "topic": "MMDS-T12",
+   "prep": "New sheet tried on paper"
+  },
+  {
+   "id": "ade-01-27-10",
+   "date": "2027-01-27",
+   "time": "10:00",
+   "end": "11:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T18",
+   "prep": "Last lecture reread"
+  },
+  {
+   "id": "ade-01-28-14",
+   "date": "2027-01-28",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T18",
+   "prep": "Wednesday's slides reread"
+  },
+  {
+   "id": "ade-01-28-15",
+   "date": "2027-01-28",
+   "time": "15:45",
+   "end": "17:15",
+   "course": "ADE",
+   "kind": "Exercise class",
+   "topic": "ADE-T18",
+   "prep": "Current sheet tried on paper"
+  },
+  {
+   "id": "mmds-02-01-14",
+   "date": "2027-02-01",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T13",
+   "prep": "Next section of the notes skimmed, two questions written down"
+  },
+  {
+   "id": "mmds-02-02-12",
+   "date": "2027-02-02",
+   "time": "12:15",
+   "end": "13:45",
+   "course": "MMDS",
+   "kind": "Lecture",
+   "topic": "MMDS-T13",
+   "prep": "Monday's notes reread"
+  },
+  {
+   "id": "mmds-02-02-17",
+   "date": "2027-02-02",
+   "time": "17:30",
+   "end": "19:00",
+   "course": "MMDS",
+   "kind": "Exercise class",
+   "topic": "MMDS-T13",
+   "prep": "New sheet tried on paper"
+  },
+  {
+   "id": "ade-02-03-10",
+   "date": "2027-02-03",
+   "time": "10:00",
+   "end": "11:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T19",
+   "prep": "Last lecture reread"
+  },
+  {
+   "id": "ade-02-04-14",
+   "date": "2027-02-04",
+   "time": "14:00",
+   "end": "15:30",
+   "course": "ADE",
+   "kind": "Lecture",
+   "topic": "ADE-T19",
+   "prep": "Wednesday's slides reread"
+  },
+  {
+   "id": "ade-02-04-15",
+   "date": "2027-02-04",
+   "time": "15:45",
+   "end": "17:15",
+   "course": "ADE",
+   "kind": "Exercise class",
+   "topic": "ADE-T19",
+   "prep": "Current sheet tried on paper"
   }
  ]
 }

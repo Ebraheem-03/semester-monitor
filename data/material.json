@@ -1,0 +1,1020 @@
+{
+ "checked": "2026-12-22",
+ "items": [
+  {
+   "id": "mn1",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T1"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 1.1 Orthogonal projections",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 6
+  },
+  {
+   "id": "mn2",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T2"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 1.2 Principal component analysis",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 10
+  },
+  {
+   "id": "mn3",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 1.3 Singular value decomposition",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 16
+  },
+  {
+   "id": "mn4",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T4"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 2.1 Affine linear functions",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 25
+  },
+  {
+   "id": "mn5",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T5"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 2.2 General basis functions",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 30
+  },
+  {
+   "id": "mn6",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T6"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 2.3 Practical aspects",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 32
+  },
+  {
+   "id": "mn7",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T7"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 3.1 Convex functions",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 38
+  },
+  {
+   "id": "mn8",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T8"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 3.2 Gradient descent",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 43
+  },
+  {
+   "id": "mn9",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T9"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 3.3 Subgradient descent",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 48
+  },
+  {
+   "id": "mn10",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T10"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 3.4 and 3.5 Stochastic gradient descent",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 52
+  },
+  {
+   "id": "mn11",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T11"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 4.1 Margin and hard SVM",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 55
+  },
+  {
+   "id": "mn12",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T12"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 4.2 Soft SVM",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 58
+  },
+  {
+   "id": "mn13",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T13"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 4.3 Kernel methods",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 61
+  },
+  {
+   "id": "mn14",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T14"
+   ],
+   "kind": "notes",
+   "label": "Lecture notes, 4.4 Multiclass problems",
+   "file": "Data_Science_A.pdf",
+   "fid": "8f002b1548652df445168c16e109ab95",
+   "page": 67
+  },
+  {
+   "id": "ml1",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T1"
+   ],
+   "kind": "slides",
+   "label": "Lecture 1 slides",
+   "file": "MathDataScience1.pdf",
+   "fid": "652a57ef711d48f6b56828506bdad323"
+  },
+  {
+   "id": "ml2",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T1",
+    "MMDS-T2"
+   ],
+   "kind": "slides",
+   "label": "Lecture 2 slides",
+   "file": "MathDataScience2.pdf",
+   "fid": "dc4505a691c51f279c308ec79e9a942d"
+  },
+  {
+   "id": "ml3",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T2"
+   ],
+   "kind": "slides",
+   "label": "Lecture 3 slides",
+   "file": "MathDataScience3.pdf",
+   "fid": "6dc67f52d3f9a0262beecae11dad60dd"
+  },
+  {
+   "id": "ml4",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "slides",
+   "label": "Lecture 4 slides",
+   "file": "MathDataScience4.pdf",
+   "fid": "bb7ebea0685e5117597c3d19b1f07964"
+  },
+  {
+   "id": "ml5",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "slides",
+   "label": "Lecture 5 slides",
+   "file": "MathDataScience5.pdf",
+   "fid": "799fa2a9aef693bb061c1617e3f4938f"
+  },
+  {
+   "id": "ml6",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T4"
+   ],
+   "kind": "slides",
+   "label": "Lecture 6 slides",
+   "file": "MathDataScience6.pdf",
+   "fid": "200d6d9b3b2aa759e3983f588eac32d2"
+  },
+  {
+   "id": "ml7",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T4",
+    "MMDS-T5"
+   ],
+   "kind": "slides",
+   "label": "Lecture 7 slides",
+   "file": "MathDataScience7.pdf",
+   "fid": "45704de54d05ec0ea671c2b4209aab2e"
+  },
+  {
+   "id": "ml8",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T5",
+    "MMDS-T6"
+   ],
+   "kind": "slides",
+   "label": "Lecture 8 slides",
+   "file": "MathDataScience8.pdf",
+   "fid": "5afc005e8853a7c17dee98140dbd4f81"
+  },
+  {
+   "id": "ml9",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T5",
+    "MMDS-T8"
+   ],
+   "kind": "slides",
+   "label": "Lecture 9 slides",
+   "file": "MathDataScience9.pdf",
+   "fid": "fa19ad02cc997966bd2a38e20916ea1b"
+  },
+  {
+   "id": "ms1",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-P1",
+    "MMDS-P2"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 1",
+   "file": "exercise-sheet-1.pdf",
+   "fid": "dbc8f19cd5db130938b79b80ed2a0359"
+  },
+  {
+   "id": "ms2",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T1",
+    "MMDS-T2"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 2",
+   "file": "exercise-sheet-2.pdf",
+   "fid": "5973f861855fd272108eef2627486e2c"
+  },
+  {
+   "id": "ms3",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 3",
+   "file": "exercise-sheet-3.pdf",
+   "fid": "dc6eca5ac4454327a34235ff316c029b"
+  },
+  {
+   "id": "ms4",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 4",
+   "file": "exercise-sheet-4.pdf",
+   "fid": "c5bc50384069116d0a75fcbdc960543c"
+  },
+  {
+   "id": "ms5",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T4"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 5",
+   "file": "exercise-sheet-5.pdf",
+   "fid": "a43884f54326afc337737b3d0293e106"
+  },
+  {
+   "id": "ms6",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T5",
+    "MMDS-T6"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 6",
+   "file": "exercise-sheet-6.pdf",
+   "fid": "859704bc117676b99151743a6e7cb1a9"
+  },
+  {
+   "id": "ms7",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T7"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 7",
+   "file": "exercise-sheet-7.pdf",
+   "fid": "f6b9e18f552613e0e548137af13655a7"
+  },
+  {
+   "id": "ms8",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T8"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 8",
+   "file": "exercise-sheet-8.pdf",
+   "fid": "aaa2301a835547c380eb51eba0b8809a"
+  },
+  {
+   "id": "ms9",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T8"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 9",
+   "file": "exercise-sheet-9.pdf",
+   "fid": "3f2b2176c4d6ba8ebaeca94a99706159"
+  },
+  {
+   "id": "ms10",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T9",
+    "MMDS-T8"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 10",
+   "file": "exercise-sheet-10.pdf",
+   "fid": "bc8adaf22b5ed1d8d7b3cb2decf4fa9c",
+   "note": "Discussed in class on 12 January."
+  },
+  {
+   "id": "mr5",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T4"
+   ],
+   "kind": "solution",
+   "label": "Remark on sheet 5, exercise 1",
+   "file": "remark-to-ex1.pdf",
+   "fid": "499d241aff0d4d42220f2c13974012a5"
+  },
+  {
+   "id": "mb1",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-P1"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, IntroductionToPython",
+   "file": "IntroductionToPython.ipynb",
+   "fid": "93a72f42b3d5083761bdd978779b6e5d"
+  },
+  {
+   "id": "mb2",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-P1"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, IntroductionToNumPy",
+   "file": "IntroductionToNumPy.ipynb",
+   "fid": "b7ac34952a05939fb47a5099c48664be"
+  },
+  {
+   "id": "mb3",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T1"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, ProjectOntoImage",
+   "file": "ProjectOntoImage.ipynb",
+   "fid": "62d2c13c33cdf6cbeff20219f77c1a32"
+  },
+  {
+   "id": "mb4",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T2"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, PCA",
+   "file": "PCA.ipynb",
+   "fid": "0ee662fd743a6ef1ceee73bfe012e078"
+  },
+  {
+   "id": "mb5",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, PolarDecomp",
+   "file": "PolarDecomp.ipynb",
+   "fid": "d712039d8bdfc794a4009c6c5788e5de"
+  },
+  {
+   "id": "mb6",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, PowerIteration",
+   "file": "PowerIteration.ipynb",
+   "fid": "b1499a07d2eade73e46826714a9df55f"
+  },
+  {
+   "id": "mb7",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, PCAusingSVD",
+   "file": "PCAusingSVD.ipynb",
+   "fid": "396e2794acd2d454ae322be287382dcf"
+  },
+  {
+   "id": "mb8",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T3"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, SVDCompression",
+   "file": "SVDCompression.ipynb",
+   "fid": "114832b97250c915e271dedf8ca8de41"
+  },
+  {
+   "id": "mb9",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T4"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, MultivariateRegression",
+   "file": "MultivariateRegression.ipynb",
+   "fid": "cf175130afe70a17bd2dee79f4128cc2"
+  },
+  {
+   "id": "mb10",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T4"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, PolyRegression",
+   "file": "PolyRegression.ipynb",
+   "fid": "9ad90e2870239167c9b9f2c246076e23"
+  },
+  {
+   "id": "mb11",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T5"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, PseudoInverseRegression",
+   "file": "PseudoInverseRegression.ipynb",
+   "fid": "a8a5256f36431a1f0ab23c9319d5df5a"
+  },
+  {
+   "id": "mb12",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T6"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, QRRegression",
+   "file": "QRRegression.ipynb",
+   "fid": "3870e748dce8751c27259f0c621aa6be"
+  },
+  {
+   "id": "mb13",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T7"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, LogisticRegression",
+   "file": "LogisticRegression.ipynb",
+   "fid": "fa7d459f222d0da1dbebb5e02dfd6db4"
+  },
+  {
+   "id": "mb14",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T8"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, GradientDescent",
+   "file": "GradientDescent.ipynb",
+   "fid": "bb1b7843821874be4e5a9e9e4612a697"
+  },
+  {
+   "id": "mb15",
+   "course": "MMDS",
+   "topics": [
+    "MMDS-T9"
+   ],
+   "kind": "notebook",
+   "label": "Notebook, LassoRegression",
+   "file": "LassoRegression.ipynb",
+   "fid": "98a57aba853985a9bece63e4166ece6c"
+  },
+  {
+   "id": "al01",
+   "course": "ADE",
+   "topics": [
+    "ADE-T1"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 1 and 2: stable matching",
+   "file": "lecture_01+02_intro_stable_matching.pdf",
+   "fid": "2d154cbe2801d519624791fa4de2d825",
+   "print": {
+    "file": "lecture_01+02_intro_stable_matching_print.pdf",
+    "fid": "4942950bbba7f51173756f5027f9acb4"
+   }
+  },
+  {
+   "id": "al03",
+   "course": "ADE",
+   "topics": [
+    "ADE-T2"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 3: greedy algorithms",
+   "file": "lecture_03_greedy_algorithms.pdf",
+   "fid": "20dca48b0359aa6f1d055ddd96946332",
+   "print": {
+    "file": "lecture_03_greedy_algorithms_print.pdf",
+    "fid": "b33c0349a9ceadc43a75c6e4189e5138"
+   }
+  },
+  {
+   "id": "al05",
+   "course": "ADE",
+   "topics": [
+    "ADE-T4"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 5: divide and conquer",
+   "file": "lecture_05_divide_and_conquer.pdf",
+   "fid": "bc7ce0b080c3b677a33c8b9b6b9a61a4",
+   "print": {
+    "file": "lecture_05_divide_and_conquer_print.pdf",
+    "fid": "4e7f636b8422df423b00cc754da846b0"
+   }
+  },
+  {
+   "id": "al07",
+   "course": "ADE",
+   "topics": [
+    "ADE-T6"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 7: dictionaries",
+   "file": "lecture_07_dictionaries.pdf",
+   "fid": "3a5a950a4ebae8d95cbef86fd7428d4a",
+   "print": {
+    "file": "lecture_07_dictionaries_print.pdf",
+    "fid": "bff2919e51d1c8fdb9cc25b9d3f3d5af"
+   }
+  },
+  {
+   "id": "al09",
+   "course": "ADE",
+   "topics": [
+    "ADE-T7"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 9: LCA and RMQ",
+   "file": "lecture_09_LCA_RMQ.pdf",
+   "fid": "52793ecbc26f440873dddadc47770f13",
+   "print": {
+    "file": "lecture_09_LCA_RMQ_print.pdf",
+    "fid": "6ca97ac9e4a1f38bb8174e7f49de434c"
+   }
+  },
+  {
+   "id": "al10",
+   "course": "ADE",
+   "topics": [
+    "ADE-T8"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 10: dynamic programming on strings",
+   "file": "lecture_10_DP_strings.pdf",
+   "fid": "4d778fc1ba0b6182c46e977869e38623",
+   "print": {
+    "file": "lecture_10_DP_strings_print.pdf",
+    "fid": "28a38be0a84fe7719c6f5022dbc8f392"
+   }
+  },
+  {
+   "id": "al11",
+   "course": "ADE",
+   "topics": [
+    "ADE-T9"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 11: BFS and DFS",
+   "file": "lecture_11_BFS_DFS_Applications.pdf",
+   "fid": "e549b835c1b8ee16c8f4aa40ff723862",
+   "print": {
+    "file": "lecture_11_BFS_DFS_Applications_print.pdf",
+    "fid": "a8bf5aed9876414fc3025132089228f5"
+   }
+  },
+  {
+   "id": "al12",
+   "course": "ADE",
+   "topics": [
+    "ADE-T10"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 12: shortest paths and tree DP",
+   "file": "lecture_12_topo_sort_tree-DP_SSSP_APSP.pdf",
+   "fid": "9f25c5173ccc10474f786f4bd6642bec",
+   "print": {
+    "file": "lecture_12_topo_sort_tree-DP_SSSP_APSP_print.pdf",
+    "fid": "d397aab3ba785dc87ec314ebf4fd542a"
+   }
+  },
+  {
+   "id": "al13",
+   "course": "ADE",
+   "topics": [
+    "ADE-T11"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 13: maximum flow",
+   "file": "lecture_13_max_flow.pdf",
+   "fid": "b67de9509c1a23d0c658c181a2924720",
+   "print": {
+    "file": "lecture_13_max_flow_print.pdf",
+    "fid": "fb55b9f4322cd374c5922a0459ff02d7"
+   }
+  },
+  {
+   "id": "al14",
+   "course": "ADE",
+   "topics": [
+    "ADE-T12"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 14: bipartite matching",
+   "file": "lecture_14_bipartite_matching.pdf",
+   "fid": "7fa7446bba78f6823f2cbeda66df6f93",
+   "print": {
+    "file": "lecture_14_bipartite_matching_print.pdf",
+    "fid": "5a551ec44984eea227130fdf9d2e8bde"
+   }
+  },
+  {
+   "id": "al15",
+   "course": "ADE",
+   "topics": [
+    "ADE-T13"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 15: reductions",
+   "file": "lecture_15_reductions.pdf",
+   "fid": "acd277bfda3e7f64c9f17ca7e22024e4",
+   "print": {
+    "file": "lecture_15_reductions_print.pdf",
+    "fid": "fc8896d88494cba575df3968b4eac389"
+   }
+  },
+  {
+   "id": "al16",
+   "course": "ADE",
+   "topics": [
+    "ADE-T14",
+    "ADE-T16"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 16: introduction to data engineering",
+   "file": "lecture_16-data_engineering_introduction.pdf",
+   "fid": "31f5c628ce2e16e100f86dfbbcbc36ae"
+  },
+  {
+   "id": "al17",
+   "course": "ADE",
+   "topics": [
+    "ADE-T14"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 17: data management basics",
+   "file": "lecture_17_data_management_basics.pdf",
+   "fid": "0d087073955151c16e1f611215fb0745"
+  },
+  {
+   "id": "al18",
+   "course": "ADE",
+   "topics": [
+    "ADE-T15"
+   ],
+   "kind": "slides",
+   "label": "Slides, lecture 18: data mining and ML basics",
+   "file": "lecture_18_data_mining_ML_basics.pdf",
+   "fid": "7f55cec0a09b80e52819ebdfaa34f753"
+  },
+  {
+   "id": "ac2",
+   "course": "ADE",
+   "topics": [
+    "ADE-T1"
+   ],
+   "kind": "notes",
+   "label": "Script, lecture 2: stable matching, runtime",
+   "file": "lecture_02_script.pdf",
+   "fid": "370c832e163d82d5a08cefc8cd31794b"
+  },
+  {
+   "id": "ac3",
+   "course": "ADE",
+   "topics": [
+    "ADE-T2"
+   ],
+   "kind": "notes",
+   "label": "Script, lecture 3: greedy algorithms",
+   "file": "lecture_03_script.pdf",
+   "fid": "d87a6751a9ce631847cfbe7df672aa5a"
+  },
+  {
+   "id": "ac4",
+   "course": "ADE",
+   "topics": [
+    "ADE-T3"
+   ],
+   "kind": "notes",
+   "label": "Script, lecture 4: recursive algorithms",
+   "file": "lecture_04_script.pdf",
+   "fid": "9f05abe5716a0398992c447816e9fd3f"
+  },
+  {
+   "id": "ac5",
+   "course": "ADE",
+   "topics": [
+    "ADE-T4"
+   ],
+   "kind": "notes",
+   "label": "Script, lecture 5: closest pair of points",
+   "file": "lecture_05_script.pdf",
+   "fid": "c43ede4f12ed3769f62472bd3046ccef"
+  },
+  {
+   "id": "ac6",
+   "course": "ADE",
+   "topics": [
+    "ADE-T5"
+   ],
+   "kind": "notes",
+   "label": "Script, lecture 6: Quicksort",
+   "file": "lecture_06_script.pdf",
+   "fid": "a4b541739663dc54de51c59673adaa5d"
+  },
+  {
+   "id": "ac7",
+   "course": "ADE",
+   "topics": [
+    "ADE-T6"
+   ],
+   "kind": "notes",
+   "label": "Script, lecture 7: search in dynamic data",
+   "file": "lecture_07_script.pdf",
+   "fid": "2fb98316d362152dfa69b4c92d961be9"
+  },
+  {
+   "id": "ac8",
+   "course": "ADE",
+   "topics": [
+    "ADE-T6"
+   ],
+   "kind": "notes",
+   "label": "Script, lecture 8: AVL trees",
+   "file": "lecture_08_script.pdf",
+   "fid": "f58e8500564f414a6d65aacc0d1daee9"
+  },
+  {
+   "id": "as1",
+   "course": "ADE",
+   "topics": [
+    "ADE-T1",
+    "ADE-T2",
+    "ADE-P2"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 01",
+   "file": "sheet01.pdf",
+   "fid": "36684c2ca6cc29734efd8682f2c4c646"
+  },
+  {
+   "id": "as2",
+   "course": "ADE",
+   "topics": [
+    "ADE-T3",
+    "ADE-P2"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 02",
+   "file": "sheet02.pdf",
+   "fid": "130d2e54fa2f0cb802b1e1b0aeab4798"
+  },
+  {
+   "id": "as3",
+   "course": "ADE",
+   "topics": [
+    "ADE-T5",
+    "ADE-T6"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 03",
+   "file": "sheet03.pdf",
+   "fid": "bc9e391d1a21b3167c27268300a5a30f"
+  },
+  {
+   "id": "as4",
+   "course": "ADE",
+   "topics": [
+    "ADE-T6",
+    "ADE-T8"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 04",
+   "file": "sheet04.pdf",
+   "fid": "48596713c1b52e057396d6b7136bd229"
+  },
+  {
+   "id": "as5",
+   "course": "ADE",
+   "topics": [
+    "ADE-T9",
+    "ADE-T10"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 05",
+   "file": "sheet05.pdf",
+   "fid": "a1c340b8ceab7eedf9cb9a49963416d9"
+  },
+  {
+   "id": "as6",
+   "course": "ADE",
+   "topics": [
+    "ADE-T11",
+    "ADE-T12"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 06",
+   "file": "sheet06.pdf",
+   "fid": "7502d8e4ec56fabb711ace69102267f3"
+  },
+  {
+   "id": "as7",
+   "course": "ADE",
+   "topics": [
+    "ADE-T14"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 07",
+   "file": "sheet07.pdf",
+   "fid": "7f97d03e7c768b03ec03dc087a7c61b6"
+  },
+  {
+   "id": "as8",
+   "course": "ADE",
+   "topics": [
+    "ADE-T14",
+    "ADE-T15"
+   ],
+   "kind": "sheet",
+   "label": "Exercise sheet 08",
+   "file": "sheet08.pdf",
+   "fid": "6b8053252858425550666f952a9c64fb"
+  },
+  {
+   "id": "ai7",
+   "course": "ADE",
+   "topics": [
+    "ADE-T14"
+   ],
+   "kind": "sheet",
+   "label": "In-class sheet 07",
+   "file": "sheet07-inclass.pdf",
+   "fid": "641f92458073043bfd52d8fec858f740"
+  },
+  {
+   "id": "ai8",
+   "course": "ADE",
+   "topics": [
+    "ADE-T14",
+    "ADE-T15"
+   ],
+   "kind": "sheet",
+   "label": "In-class sheet 08",
+   "file": "sheet08-inclass.pdf",
+   "fid": "1de468c7b034f630b50da656dcec0317"
+  },
+  {
+   "id": "ao7",
+   "course": "ADE",
+   "topics": [
+    "ADE-T14"
+   ],
+   "kind": "solution",
+   "label": "Official solution, in-class sheet 07",
+   "file": "sheet07-inclass-solution.pdf",
+   "fid": "67a1306a41193897fe1f8c60c84b5456"
+  },
+  {
+   "id": "ax1",
+   "course": "ADE",
+   "topics": [
+    "ADE-M1"
+   ],
+   "kind": "exam",
+   "label": "Trial exam, algorithms half",
+   "file": "trial_exam.pdf",
+   "fid": "f05ebcf979896891252e1196917f41ed"
+  },
+  {
+   "id": "pw",
+   "course": "OWN",
+   "topics": [],
+   "kind": "own",
+   "label": "Warm-up workbook",
+   "file": "Warm-up workbook.pdf",
+   "fid": ""
+  },
+  {
+   "id": "pd",
+   "course": "OWN",
+   "topics": [],
+   "kind": "own",
+   "label": "Paper defence pack",
+   "file": "Paper defence pack.pdf",
+   "fid": ""
+  },
+  {
+   "id": "pq",
+   "course": "OWN",
+   "topics": [],
+   "kind": "own",
+   "label": "Diagnostic questions",
+   "file": "Diagnostic questions.pdf",
+   "fid": ""
+  },
+  {
+   "id": "ps",
+   "course": "OWN",
+   "topics": [],
+   "kind": "own",
+   "label": "Diagnostic solutions",
+   "file": "Diagnostic solutions.pdf",
+   "fid": ""
+  }
+ ]
+}
