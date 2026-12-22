@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:50:00+01:00",
+ "updated": "2026-12-22T05:20:00+01:00",
  "exams": [
   {
    "name": "Seminar talk",
@@ -24,7 +24,7 @@
   }
  ],
  "papers": {
-  "found": 0,
+  "found": 36,
   "screened": 0,
   "read": 0,
   "verified": 0,
@@ -63,6 +63,10 @@
   {
    "date": "2026-12-22",
    "text": "Plan reset to start from zero. Monitor launched."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Library added: 36 candidate papers and resources for every topic."
   }
  ],
  "tasks": [

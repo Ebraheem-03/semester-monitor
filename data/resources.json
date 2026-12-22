@@ -1,0 +1,1418 @@
+{
+"checked": "2026-12-22",
+"items": [
+{
+"id": "r1",
+"topic": "ADE-P1",
+"course": "ADE",
+"kind": "read",
+"title": "Proof by induction, notes",
+"by": "Jeff Erickson",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/notes/98-induction.pdf"
+},
+{
+"id": "r2",
+"topic": "ADE-P1",
+"course": "ADE",
+"kind": "read",
+"title": "Mathematics for Computer Science, full course",
+"by": "MIT 6.042J",
+"url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/"
+},
+{
+"id": "r3",
+"topic": "ADE-P2",
+"course": "ADE",
+"kind": "watch",
+"title": "Problem session 1: asymptotic behaviour",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=IPSaG9RRc-k"
+},
+{
+"id": "r4",
+"topic": "ADE-P2",
+"course": "ADE",
+"kind": "watch",
+"title": "Matrix multiplication and the master theorem",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=09vU-wVwW3U"
+},
+{
+"id": "r5",
+"topic": "ADE-P2",
+"course": "ADE",
+"kind": "read",
+"title": "Solving recurrences, notes",
+"by": "Jeff Erickson",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/notes/99-recurrences.pdf"
+},
+{
+"id": "r6",
+"topic": "ADE-P2",
+"course": "ADE",
+"kind": "read",
+"title": "Algorithm analysis, slides",
+"by": "Kleinberg and Tardos",
+"url": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/02AlgorithmAnalysis.pdf"
+},
+{
+"id": "r7",
+"topic": "ADE-P3",
+"course": "ADE",
+"kind": "watch",
+"title": "Algorithms and computation",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=ZA-tUyM_y7s"
+},
+{
+"id": "r8",
+"topic": "ADE-P3",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 5: Basic graph algorithms",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf"
+},
+{
+"id": "r9",
+"topic": "ADE-P3",
+"course": "ADE",
+"kind": "practise",
+"title": "Step through graph traversals",
+"by": "VisuAlgo",
+"url": "https://visualgo.net/en"
+},
+{
+"id": "r10",
+"topic": "ADE-T1",
+"course": "ADE",
+"kind": "watch",
+"title": "Stable matching",
+"by": "MIT OpenCourseWare",
+"url": "https://www.youtube.com/watch?v=RE5PmdGNgj0"
+},
+{
+"id": "r11",
+"topic": "ADE-T1",
+"course": "ADE",
+"kind": "watch",
+"title": "Stable marriage problem, short intuition",
+"by": "Numberphile",
+"url": "https://www.youtube.com/watch?v=Qcv1IqHWAzg"
+},
+{
+"id": "r12",
+"topic": "ADE-T1",
+"course": "ADE",
+"kind": "read",
+"title": "Stable matching, slides with proofs",
+"by": "Kleinberg and Tardos",
+"url": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/01StableMatching.pdf"
+},
+{
+"id": "r13",
+"topic": "ADE-T2",
+"course": "ADE",
+"kind": "watch",
+"title": "Interval scheduling",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=2P-yW7LQr08"
+},
+{
+"id": "r14",
+"topic": "ADE-T2",
+"course": "ADE",
+"kind": "watch",
+"title": "Greedy algorithms, recitation",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=-QcPo_DWJk4"
+},
+{
+"id": "r15",
+"topic": "ADE-T2",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 4: Greedy algorithms",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf"
+},
+{
+"id": "r16",
+"topic": "ADE-T2",
+"course": "ADE",
+"kind": "read",
+"title": "Greedy algorithms, slides",
+"by": "Kleinberg and Tardos",
+"url": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsI.pdf"
+},
+{
+"id": "r17",
+"topic": "ADE-T2",
+"course": "ADE",
+"kind": "practise",
+"title": "Problem sets with solutions",
+"by": "MIT 6.046J",
+"url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/"
+},
+{
+"id": "r18",
+"topic": "ADE-T3",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 1: Recursion",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/01-recursion.pdf"
+},
+{
+"id": "r19",
+"topic": "ADE-T3",
+"course": "ADE",
+"kind": "read",
+"title": "Solving recurrences, notes",
+"by": "Jeff Erickson",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/notes/99-recurrences.pdf"
+},
+{
+"id": "r20",
+"topic": "ADE-T3",
+"course": "ADE",
+"kind": "practise",
+"title": "Problem sets with solutions",
+"by": "MIT 6.006",
+"url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/resource-index/"
+},
+{
+"id": "r21",
+"topic": "ADE-T4",
+"course": "ADE",
+"kind": "watch",
+"title": "Closest pair of points",
+"by": "Sharma Thankachan",
+"url": "https://www.youtube.com/watch?v=kCLGVat2SHk"
+},
+{
+"id": "r22",
+"topic": "ADE-T4",
+"course": "ADE",
+"kind": "watch",
+"title": "Convex hull and median finding",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=EzeYI7p9MjU"
+},
+{
+"id": "r23",
+"topic": "ADE-T4",
+"course": "ADE",
+"kind": "read",
+"title": "Divide and conquer, slides",
+"by": "Kleinberg and Tardos",
+"url": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/05DivideAndConquerI.pdf"
+},
+{
+"id": "r24",
+"topic": "ADE-T4",
+"course": "ADE",
+"kind": "read",
+"title": "Closest pair, worked code",
+"by": "CP-Algorithms",
+"url": "https://cp-algorithms.com/geometry/nearest_points.html"
+},
+{
+"id": "r25",
+"topic": "ADE-T5",
+"course": "ADE",
+"kind": "watch",
+"title": "Sets and sorting",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=oS9aPzUNG-s"
+},
+{
+"id": "r26",
+"topic": "ADE-T5",
+"course": "ADE",
+"kind": "watch",
+"title": "Linear sorting",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=yndgIDO0zQQ"
+},
+{
+"id": "r27",
+"topic": "ADE-T5",
+"course": "ADE",
+"kind": "watch",
+"title": "Randomised quicksort",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=cNB2lADK3_s"
+},
+{
+"id": "r28",
+"topic": "ADE-T5",
+"course": "ADE",
+"kind": "read",
+"title": "Sorting lower bounds, notes",
+"by": "Jeff Erickson",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/notes/12-lowerbounds.pdf"
+},
+{
+"id": "r29",
+"topic": "ADE-T5",
+"course": "ADE",
+"kind": "practise",
+"title": "Watch sorting algorithms run",
+"by": "VisuAlgo",
+"url": "https://visualgo.net/en"
+},
+{
+"id": "r30",
+"topic": "ADE-T6",
+"course": "ADE",
+"kind": "watch",
+"title": "Hashing",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=Nu8YGneFCWE"
+},
+{
+"id": "r31",
+"topic": "ADE-T6",
+"course": "ADE",
+"kind": "watch",
+"title": "Binary trees, part 1",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=76dhtgZt38A"
+},
+{
+"id": "r32",
+"topic": "ADE-T6",
+"course": "ADE",
+"kind": "watch",
+"title": "Binary trees, part 2: AVL",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=U1JYwHcFfso"
+},
+{
+"id": "r33",
+"topic": "ADE-T6",
+"course": "ADE",
+"kind": "watch",
+"title": "Universal and perfect hashing",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=z0lJ2k0sl1g"
+},
+{
+"id": "r34",
+"topic": "ADE-T6",
+"course": "ADE",
+"kind": "read",
+"title": "Hashing, notes",
+"by": "Jeff Erickson",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/notes/05-hashing.pdf"
+},
+{
+"id": "r35",
+"topic": "ADE-T6",
+"course": "ADE",
+"kind": "practise",
+"title": "Problem session 4",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=MAyraVVYB64"
+},
+{
+"id": "r36",
+"topic": "ADE-T7",
+"course": "ADE",
+"kind": "watch",
+"title": "Static trees: LCA and RMQ",
+"by": "MIT 6.851",
+"url": "https://www.youtube.com/watch?v=0rCFkuQS968"
+},
+{
+"id": "r37",
+"topic": "ADE-T7",
+"course": "ADE",
+"kind": "read",
+"title": "Lowest common ancestor",
+"by": "CP-Algorithms",
+"url": "https://cp-algorithms.com/graph/lca.html"
+},
+{
+"id": "r38",
+"topic": "ADE-T7",
+"course": "ADE",
+"kind": "read",
+"title": "Sparse table",
+"by": "CP-Algorithms",
+"url": "https://cp-algorithms.com/data_structures/sparse-table.html"
+},
+{
+"id": "r39",
+"topic": "ADE-T7",
+"course": "ADE",
+"kind": "read",
+"title": "LCA in constant time",
+"by": "CP-Algorithms",
+"url": "https://cp-algorithms.com/graph/lca_farachcoltonbender.html"
+},
+{
+"id": "r40",
+"topic": "ADE-T8",
+"course": "ADE",
+"kind": "watch",
+"title": "LCS, LIS and coins",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=KLBCUx1is2c"
+},
+{
+"id": "r41",
+"topic": "ADE-T8",
+"course": "ADE",
+"kind": "watch",
+"title": "How to set up a dynamic program",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=r4-cftqTcdI"
+},
+{
+"id": "r42",
+"topic": "ADE-T8",
+"course": "ADE",
+"kind": "watch",
+"title": "Advanced dynamic programming",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=Tw1k46ywN6E"
+},
+{
+"id": "r43",
+"topic": "ADE-T8",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 3: Dynamic programming",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf"
+},
+{
+"id": "r44",
+"topic": "ADE-T8",
+"course": "ADE",
+"kind": "practise",
+"title": "Problem session 8",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=UuxR0NCkg0k"
+},
+{
+"id": "r45",
+"topic": "ADE-T9",
+"course": "ADE",
+"kind": "watch",
+"title": "Breadth-first search",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=oFVYVzlvk9c"
+},
+{
+"id": "r46",
+"topic": "ADE-T9",
+"course": "ADE",
+"kind": "watch",
+"title": "Depth-first search",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=IBfWDYSffUU"
+},
+{
+"id": "r47",
+"topic": "ADE-T9",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 6: Depth-first search",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf"
+},
+{
+"id": "r48",
+"topic": "ADE-T9",
+"course": "ADE",
+"kind": "read",
+"title": "Graphs, slides",
+"by": "Kleinberg and Tardos",
+"url": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/03Graphs.pdf"
+},
+{
+"id": "r49",
+"topic": "ADE-T10",
+"course": "ADE",
+"kind": "watch",
+"title": "Weighted shortest paths",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=5cF5Bgv59Sc"
+},
+{
+"id": "r50",
+"topic": "ADE-T10",
+"course": "ADE",
+"kind": "watch",
+"title": "Bellman-Ford",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=f9cVS_URPc0"
+},
+{
+"id": "r51",
+"topic": "ADE-T10",
+"course": "ADE",
+"kind": "watch",
+"title": "Dijkstra",
+"by": "MIT 6.006",
+"url": "https://www.youtube.com/watch?v=NSHizBK9JD8"
+},
+{
+"id": "r52",
+"topic": "ADE-T10",
+"course": "ADE",
+"kind": "watch",
+"title": "All-pairs shortest paths",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=NzgFUwOaoIw"
+},
+{
+"id": "r53",
+"topic": "ADE-T10",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 8: Shortest paths",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/08-sssp.pdf"
+},
+{
+"id": "r54",
+"topic": "ADE-T10",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 9: All-pairs shortest paths",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/09-apsp.pdf"
+},
+{
+"id": "r55",
+"topic": "ADE-T11",
+"course": "ADE",
+"kind": "watch",
+"title": "Max flow, min cut",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=VYZGlgzr_As"
+},
+{
+"id": "r56",
+"topic": "ADE-T11",
+"course": "ADE",
+"kind": "watch",
+"title": "Network flow and matching, recitation",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=0CdxkgAjsDA"
+},
+{
+"id": "r57",
+"topic": "ADE-T11",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 10: Maximum flows",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/10-maxflow.pdf"
+},
+{
+"id": "r58",
+"topic": "ADE-T11",
+"course": "ADE",
+"kind": "read",
+"title": "Network flow, slides",
+"by": "Kleinberg and Tardos",
+"url": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowI.pdf"
+},
+{
+"id": "r59",
+"topic": "ADE-T11",
+"course": "ADE",
+"kind": "practise",
+"title": "Exams with solutions",
+"by": "MIT 6.046J",
+"url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/exams/"
+},
+{
+"id": "r60",
+"topic": "ADE-T12",
+"course": "ADE",
+"kind": "watch",
+"title": "Matching",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=8C_T4iTzPCU"
+},
+{
+"id": "r61",
+"topic": "ADE-T12",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 11: Applications of flows",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/11-maxflowapps.pdf"
+},
+{
+"id": "r62",
+"topic": "ADE-T12",
+"course": "ADE",
+"kind": "read",
+"title": "Bipartite matching and modelling, slides",
+"by": "Kleinberg and Tardos",
+"url": "https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowII.pdf"
+},
+{
+"id": "r63",
+"topic": "ADE-T12",
+"course": "ADE",
+"kind": "read",
+"title": "Kuhn's algorithm",
+"by": "CP-Algorithms",
+"url": "https://cp-algorithms.com/graph/kuhn_maximum_bipartite_matching.html"
+},
+{
+"id": "r64",
+"topic": "ADE-T13",
+"course": "ADE",
+"kind": "watch",
+"title": "P, NP and reductions",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=eHZifpgyH_4"
+},
+{
+"id": "r65",
+"topic": "ADE-T13",
+"course": "ADE",
+"kind": "watch",
+"title": "NP-complete problems, recitation",
+"by": "MIT 6.046J",
+"url": "https://www.youtube.com/watch?v=G7mqtB6npfE"
+},
+{
+"id": "r66",
+"topic": "ADE-T13",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 12: NP-hardness",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/12-nphard.pdf"
+},
+{
+"id": "r67",
+"topic": "ADE-T14",
+"course": "ADE",
+"kind": "watch",
+"title": "Relational model and algebra",
+"by": "CMU 15-445",
+"url": "https://www.youtube.com/watch?v=uikbtpVZS2s"
+},
+{
+"id": "r68",
+"topic": "ADE-T14",
+"course": "ADE",
+"kind": "watch",
+"title": "Modern SQL",
+"by": "CMU 15-445",
+"url": "https://www.youtube.com/watch?v=II5qNuxfSoo"
+},
+{
+"id": "r69",
+"topic": "ADE-T14",
+"course": "ADE",
+"kind": "watch",
+"title": "ER diagram to tables",
+"by": "Giraffe Academy",
+"url": "https://www.youtube.com/watch?v=xQRRf5fOAt8"
+},
+{
+"id": "r70",
+"topic": "ADE-T14",
+"course": "ADE",
+"kind": "practise",
+"title": "Relational algebra calculator",
+"by": "RelaX, University of Innsbruck",
+"url": "https://dbis-uibk.github.io/relax/landing"
+},
+{
+"id": "r71",
+"topic": "ADE-T14",
+"course": "ADE",
+"kind": "practise",
+"title": "SQL exercises with answers",
+"by": "PostgreSQL Exercises",
+"url": "https://pgexercises.com/"
+},
+{
+"id": "r72",
+"topic": "ADE-T15",
+"course": "ADE",
+"kind": "watch",
+"title": "Frequent itemsets",
+"by": "Stanford, Massive Datasets",
+"url": "https://www.youtube.com/watch?v=O9QnC5WJJ90"
+},
+{
+"id": "r73",
+"topic": "ADE-T15",
+"course": "ADE",
+"kind": "watch",
+"title": "The A-Priori algorithm",
+"by": "Stanford, Massive Datasets",
+"url": "https://www.youtube.com/watch?v=tY1JE6XFjCY"
+},
+{
+"id": "r74",
+"topic": "ADE-T15",
+"course": "ADE",
+"kind": "watch",
+"title": "Decision trees and ensembles",
+"by": "Stanford CS229",
+"url": "https://www.youtube.com/watch?v=wr9gUr-eWdA"
+},
+{
+"id": "r75",
+"topic": "ADE-T15",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 5: Association analysis",
+"by": "Tan et al., Data Mining",
+"url": "https://www-users.cse.umn.edu/~kumar001/dmbook/ch5_association_analysis.pdf"
+},
+{
+"id": "r76",
+"topic": "ADE-T15",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 3: Classification",
+"by": "Tan et al., Data Mining",
+"url": "https://www-users.cse.umn.edu/~kumar001/dmbook/ch3_classification.pdf"
+},
+{
+"id": "r77",
+"topic": "ADE-T15",
+"course": "ADE",
+"kind": "read",
+"title": "Nearest neighbours, slides",
+"by": "Tan et al., Data Mining",
+"url": "https://www-users.cse.umn.edu/~kumar001/dmbook/slides/chap4_knn.pdf"
+},
+{
+"id": "r78",
+"topic": "ADE-T16",
+"course": "ADE",
+"kind": "watch",
+"title": "Data profiling, a primer (1 hour, English)",
+"by": "Felix Naumann, HPI",
+"url": "https://www.tele-task.de/lecture/video/10354/"
+},
+{
+"id": "r79",
+"topic": "ADE-T16",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 2: Data and data quality, slides",
+"by": "Tan et al., Data Mining",
+"url": "https://www-users.cse.umn.edu/~kumar001/dmbook/slides/chap2_data.pdf"
+},
+{
+"id": "r80",
+"topic": "ADE-T17",
+"course": "ADE",
+"kind": "watch",
+"title": "Distance measures",
+"by": "Stanford, Massive Datasets",
+"url": "https://www.youtube.com/watch?v=EmxxOyLcYrw"
+},
+{
+"id": "r81",
+"topic": "ADE-T17",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 4: String matching, slides",
+"by": "Principles of Data Integration",
+"url": "https://research.cs.wisc.edu/dibook/slides/Chapter_4.ppt"
+},
+{
+"id": "r82",
+"topic": "ADE-T17",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 3: Edit distance",
+"by": "Erickson, Algorithms",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf"
+},
+{
+"id": "r83",
+"topic": "ADE-T18",
+"course": "ADE",
+"kind": "watch",
+"title": "Schema matching with embeddings",
+"by": "TU Darmstadt",
+"url": "https://www.youtube.com/watch?v=ZyGYx3MC1Fw"
+},
+{
+"id": "r84",
+"topic": "ADE-T18",
+"course": "ADE",
+"kind": "watch",
+"title": "Entity matching with hashing",
+"by": "Stanford, Massive Datasets",
+"url": "https://www.youtube.com/watch?v=QzXE8JDGxus"
+},
+{
+"id": "r85",
+"topic": "ADE-T18",
+"course": "ADE",
+"kind": "watch",
+"title": "Entity resolution step by step",
+"by": "Senzing",
+"url": "https://www.youtube.com/watch?v=VFE3kGdoXzA"
+},
+{
+"id": "r86",
+"topic": "ADE-T18",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 5: Schema matching, slides",
+"by": "Principles of Data Integration",
+"url": "https://research.cs.wisc.edu/dibook/slides/Chapter_5.ppt"
+},
+{
+"id": "r87",
+"topic": "ADE-T18",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 7: Data matching, slides",
+"by": "Principles of Data Integration",
+"url": "https://research.cs.wisc.edu/dibook/slides/Chapter_7.ppt"
+},
+{
+"id": "r88",
+"topic": "ADE-T18",
+"course": "ADE",
+"kind": "practise",
+"title": "Try schema matchers on real tables",
+"by": "Valentine",
+"url": "https://github.com/delftdata/valentine"
+},
+{
+"id": "r89",
+"topic": "ADE-T19",
+"course": "ADE",
+"kind": "read",
+"title": "Chapter 1: Introduction, slides",
+"by": "Principles of Data Integration",
+"url": "https://research.cs.wisc.edu/dibook/slides/Chapter_1.ppt"
+},
+{
+"id": "r90",
+"topic": "ADE-T19",
+"course": "ADE",
+"kind": "read",
+"title": "Synthetic data, documentation",
+"by": "Synthetic Data Vault",
+"url": "https://docs.sdv.dev/sdv"
+},
+{
+"id": "r91",
+"topic": "MMDS-P1",
+"course": "MMDS",
+"kind": "watch",
+"title": "Vectors",
+"by": "3Blue1Brown",
+"url": "https://www.youtube.com/watch?v=fNk_zzaMoSs"
+},
+{
+"id": "r92",
+"topic": "MMDS-P1",
+"course": "MMDS",
+"kind": "watch",
+"title": "Dot products and duality",
+"by": "3Blue1Brown",
+"url": "https://www.youtube.com/watch?v=LyGKycYT2v0"
+},
+{
+"id": "r93",
+"topic": "MMDS-P1",
+"course": "MMDS",
+"kind": "watch",
+"title": "The four fundamental subspaces",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=nHlE7EgJFds"
+},
+{
+"id": "r94",
+"topic": "MMDS-P1",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapters 2 and 3: Linear algebra, geometry",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r95",
+"topic": "MMDS-P1",
+"course": "MMDS",
+"kind": "practise",
+"title": "Past exams with solutions",
+"by": "MIT 18.06",
+"url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/exams/"
+},
+{
+"id": "r96",
+"topic": "MMDS-P2",
+"course": "MMDS",
+"kind": "watch",
+"title": "Eigenvectors and eigenvalues",
+"by": "3Blue1Brown",
+"url": "https://www.youtube.com/watch?v=PFDu9oVAE-g"
+},
+{
+"id": "r97",
+"topic": "MMDS-P2",
+"course": "MMDS",
+"kind": "watch",
+"title": "Eigenvalues and eigenvectors",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=cdZnhQjJu4I"
+},
+{
+"id": "r98",
+"topic": "MMDS-P2",
+"course": "MMDS",
+"kind": "watch",
+"title": "Symmetric matrices, positive definiteness",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=UCc9q_cAhho"
+},
+{
+"id": "r99",
+"topic": "MMDS-P2",
+"course": "MMDS",
+"kind": "watch",
+"title": "Positive definite and semidefinite",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=xsP-S7yKaRA"
+},
+{
+"id": "r100",
+"topic": "MMDS-P2",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 4: Matrix decompositions",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r101",
+"topic": "MMDS-P3",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 5: Vector calculus",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r102",
+"topic": "MMDS-P3",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 6: Probability, covariance",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r103",
+"topic": "MMDS-T1",
+"course": "MMDS",
+"kind": "watch",
+"title": "Projections onto subspaces",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=Y_Ac6KiQ1t0"
+},
+{
+"id": "r104",
+"topic": "MMDS-T1",
+"course": "MMDS",
+"kind": "watch",
+"title": "Projection matrices and least squares",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=osh80YCg_GM"
+},
+{
+"id": "r105",
+"topic": "MMDS-T1",
+"course": "MMDS",
+"kind": "watch",
+"title": "Orthogonal matrices and Gram-Schmidt",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=0MtwqhIwdrI"
+},
+{
+"id": "r106",
+"topic": "MMDS-T1",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 3: Analytic geometry",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r107",
+"topic": "MMDS-T2",
+"course": "MMDS",
+"kind": "watch",
+"title": "PCA and ICA",
+"by": "Stanford CS229",
+"url": "https://www.youtube.com/watch?v=dyb_cFywuik"
+},
+{
+"id": "r108",
+"topic": "MMDS-T2",
+"course": "MMDS",
+"kind": "watch",
+"title": "Eckart-Young: closest rank k matrix",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=Y4f7K9XF04k"
+},
+{
+"id": "r109",
+"topic": "MMDS-T2",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 10: PCA",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r110",
+"topic": "MMDS-T2",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 23: Dimensionality reduction",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r111",
+"topic": "MMDS-T3",
+"course": "MMDS",
+"kind": "watch",
+"title": "Singular value decomposition",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=rYz83XPxiZo"
+},
+{
+"id": "r112",
+"topic": "MMDS-T3",
+"course": "MMDS",
+"kind": "watch",
+"title": "Singular value decomposition",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=TX_vooSnhm8"
+},
+{
+"id": "r113",
+"topic": "MMDS-T3",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 4: Matrix decompositions",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r114",
+"topic": "MMDS-T3",
+"course": "MMDS",
+"kind": "practise",
+"title": "Problem sets by lecture",
+"by": "MIT 18.065",
+"url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/assignments/"
+},
+{
+"id": "r115",
+"topic": "MMDS-T4",
+"course": "MMDS",
+"kind": "watch",
+"title": "Linear regression and gradient descent",
+"by": "Stanford CS229",
+"url": "https://www.youtube.com/watch?v=4b4MUYve_U8"
+},
+{
+"id": "r116",
+"topic": "MMDS-T4",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 9: Linear regression",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r117",
+"topic": "MMDS-T4",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 9: Linear predictors",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r118",
+"topic": "MMDS-T5",
+"course": "MMDS",
+"kind": "watch",
+"title": "Left and right inverses, pseudoinverse",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=Go2aLo7ZOlU"
+},
+{
+"id": "r119",
+"topic": "MMDS-T5",
+"course": "MMDS",
+"kind": "watch",
+"title": "Four ways to solve least squares",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=ZUU57Q3CFOU"
+},
+{
+"id": "r120",
+"topic": "MMDS-T5",
+"course": "MMDS",
+"kind": "watch",
+"title": "Minimum-norm solutions",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=MuEW9pG9oxE"
+},
+{
+"id": "r121",
+"topic": "MMDS-T5",
+"course": "MMDS",
+"kind": "practise",
+"title": "Problem sets by lecture",
+"by": "MIT 18.065",
+"url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/assignments/"
+},
+{
+"id": "r122",
+"topic": "MMDS-T6",
+"course": "MMDS",
+"kind": "watch",
+"title": "Difficulties with Ax = b",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=Z_5uLqcwDgM"
+},
+{
+"id": "r123",
+"topic": "MMDS-T6",
+"course": "MMDS",
+"kind": "watch",
+"title": "Gram-Schmidt and QR",
+"by": "MIT 18.06",
+"url": "https://www.youtube.com/watch?v=0MtwqhIwdrI"
+},
+{
+"id": "r124",
+"topic": "MMDS-T6",
+"course": "MMDS",
+"kind": "watch",
+"title": "Computing eigenvalues and singular values",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=d32WV1rKoVk"
+},
+{
+"id": "r125",
+"topic": "MMDS-T7",
+"course": "MMDS",
+"kind": "watch",
+"title": "Convex optimization, lecture 3",
+"by": "Stephen Boyd, Stanford",
+"url": "https://www.youtube.com/watch?v=kcOodzDGV4c"
+},
+{
+"id": "r126",
+"topic": "MMDS-T7",
+"course": "MMDS",
+"kind": "watch",
+"title": "Convex optimization, lecture 4",
+"by": "Stephen Boyd, Stanford",
+"url": "https://www.youtube.com/watch?v=lEN2xvTTr0E"
+},
+{
+"id": "r127",
+"topic": "MMDS-T7",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 3: Convex functions",
+"by": "Boyd and Vandenberghe",
+"url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf"
+},
+{
+"id": "r128",
+"topic": "MMDS-T7",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 12: Convex learning problems",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r129",
+"topic": "MMDS-T7",
+"course": "MMDS",
+"kind": "practise",
+"title": "Homework with solutions",
+"by": "Stanford EE364A",
+"url": "https://see.stanford.edu/Course/EE364A"
+},
+{
+"id": "r130",
+"topic": "MMDS-T8",
+"course": "MMDS",
+"kind": "watch",
+"title": "Gradient descent: downhill to a minimum",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=AeRwohPuUHQ"
+},
+{
+"id": "r131",
+"topic": "MMDS-T8",
+"course": "MMDS",
+"kind": "watch",
+"title": "Minimising a function step by step",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=nvXRJIBOREc"
+},
+{
+"id": "r132",
+"topic": "MMDS-T8",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 9: Unconstrained minimisation",
+"by": "Boyd and Vandenberghe",
+"url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf"
+},
+{
+"id": "r133",
+"topic": "MMDS-T8",
+"course": "MMDS",
+"kind": "read",
+"title": "Optimisation chapter",
+"by": "Bach, Learning Theory",
+"url": "https://www.di.ens.fr/~fbach/ltfp_book.pdf"
+},
+{
+"id": "r134",
+"topic": "MMDS-T9",
+"course": "MMDS",
+"kind": "watch",
+"title": "Subgradients, lecture 1",
+"by": "Stephen Boyd, Stanford",
+"url": "https://www.youtube.com/watch?v=U3lJAObbMFI"
+},
+{
+"id": "r135",
+"topic": "MMDS-T9",
+"course": "MMDS",
+"kind": "watch",
+"title": "Subgradient methods, lecture 3",
+"by": "Stephen Boyd, Stanford",
+"url": "https://www.youtube.com/watch?v=B51GgGCHBRk"
+},
+{
+"id": "r136",
+"topic": "MMDS-T9",
+"course": "MMDS",
+"kind": "read",
+"title": "Subgradients, notes",
+"by": "Stanford EE364b",
+"url": "https://web.stanford.edu/class/ee364b/lectures/subgradients_notes.pdf"
+},
+{
+"id": "r137",
+"topic": "MMDS-T9",
+"course": "MMDS",
+"kind": "read",
+"title": "Subgradient methods, notes",
+"by": "Stanford EE364b",
+"url": "https://web.stanford.edu/class/ee364b/lectures/subgrad_method_notes.pdf"
+},
+{
+"id": "r138",
+"topic": "MMDS-T10",
+"course": "MMDS",
+"kind": "watch",
+"title": "Stochastic gradient descent",
+"by": "MIT 18.065",
+"url": "https://www.youtube.com/watch?v=k3AiUhwHQ28"
+},
+{
+"id": "r139",
+"topic": "MMDS-T10",
+"course": "MMDS",
+"kind": "read",
+"title": "Stochastic subgradient method, notes",
+"by": "Stanford EE364b",
+"url": "https://web.stanford.edu/class/ee364b/lectures/stoch_subgrad_notes.pdf"
+},
+{
+"id": "r140",
+"topic": "MMDS-T10",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 14: Stochastic gradient descent",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r141",
+"topic": "MMDS-T11",
+"course": "MMDS",
+"kind": "watch",
+"title": "Support vector machines",
+"by": "Stanford CS229",
+"url": "https://www.youtube.com/watch?v=lDwow4aOrtg"
+},
+{
+"id": "r142",
+"topic": "MMDS-T11",
+"course": "MMDS",
+"kind": "read",
+"title": "Lecture 9: SVM",
+"by": "Cornell CS4780",
+"url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote09.html"
+},
+{
+"id": "r143",
+"topic": "MMDS-T11",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 15: Support vector machines",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r144",
+"topic": "MMDS-T12",
+"course": "MMDS",
+"kind": "read",
+"title": "Lecture 9: SVM, soft constraints",
+"by": "Cornell CS4780",
+"url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote09.html"
+},
+{
+"id": "r145",
+"topic": "MMDS-T12",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 12: Support vector machines",
+"by": "Mathematics for Machine Learning",
+"url": "https://mml-book.github.io/"
+},
+{
+"id": "r146",
+"topic": "MMDS-T12",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 15: Soft-SVM",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r147",
+"topic": "MMDS-T13",
+"course": "MMDS",
+"kind": "watch",
+"title": "Kernels",
+"by": "Stanford CS229",
+"url": "https://www.youtube.com/watch?v=8NYoQiRANpg"
+},
+{
+"id": "r148",
+"topic": "MMDS-T13",
+"course": "MMDS",
+"kind": "read",
+"title": "Lecture 13: Kernels",
+"by": "Cornell CS4780",
+"url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote13.html"
+},
+{
+"id": "r149",
+"topic": "MMDS-T13",
+"course": "MMDS",
+"kind": "read",
+"title": "Lecture 14: Kernels continued",
+"by": "Cornell CS4780",
+"url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote14.html"
+},
+{
+"id": "r150",
+"topic": "MMDS-T13",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 16: Kernel methods",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r151",
+"topic": "MMDS-T14",
+"course": "MMDS",
+"kind": "read",
+"title": "Chapter 17: Multiclass and ranking",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+},
+{
+"id": "r152",
+"topic": "",
+"course": "SEM",
+"kind": "read",
+"title": "Sign Language Processing, open field overview",
+"by": "Moryossef and Goldberg",
+"url": "https://rylo.com/sign/research/"
+},
+{
+"id": "r153",
+"topic": "",
+"course": "SEM",
+"kind": "read",
+"title": "sign-lang@LREC anthology, 2004 to 2026",
+"by": "University of Hamburg",
+"url": "https://www.sign-lang.uni-hamburg.de/lrec/"
+},
+{
+"id": "r154",
+"topic": "",
+"course": "SEM",
+"kind": "read",
+"title": "2026 sign language workshop proceedings",
+"by": "ACL Anthology",
+"url": "https://aclanthology.org/volumes/2026.signlang-1/"
+},
+{
+"id": "r155",
+"topic": "",
+"course": "ADE",
+"kind": "practise",
+"title": "Exams with solutions",
+"by": "MIT 6.046J",
+"url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/exams/"
+},
+{
+"id": "r156",
+"topic": "",
+"course": "ADE",
+"kind": "read",
+"title": "Algorithms, whole book",
+"by": "Jeff Erickson",
+"url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf"
+},
+{
+"id": "r157",
+"topic": "",
+"course": "MMDS",
+"kind": "read",
+"title": "Understanding Machine Learning, whole book",
+"by": "Shalev-Shwartz and Ben-David",
+"url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf"
+}
+]
+}
