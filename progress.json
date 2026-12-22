@@ -1,0 +1,673 @@
+{
+ "updated": "2026-12-22T03:50:00+01:00",
+ "exams": [
+  {
+   "name": "Seminar talk",
+   "course": "SEM",
+   "date": "2027-02-01"
+  },
+  {
+   "name": "Algorithms and data engineering",
+   "course": "ADE",
+   "date": "2027-02-11"
+  },
+  {
+   "name": "Maths methods A",
+   "course": "MMDS",
+   "date": "2027-02-16",
+   "note": "date to be confirmed"
+  },
+  {
+   "name": "Literature review",
+   "course": "SEM",
+   "date": "2027-03-01"
+  }
+ ],
+ "papers": {
+  "found": 0,
+  "screened": 0,
+  "read": 0,
+  "verified": 0,
+  "target": 25
+ },
+ "mocks": [],
+ "target": 85,
+ "gates": [
+  {
+   "date": "2027-01-03",
+   "title": "Foundations",
+   "test": "Diagnostic retake at 80% or more; about 35 papers screened",
+   "state": "open"
+  },
+  {
+   "date": "2027-01-24",
+   "title": "First mocks",
+   "test": "60% or more in both; 25 papers read",
+   "state": "open"
+  },
+  {
+   "date": "2027-01-31",
+   "title": "Exam level",
+   "test": "75% or more in both; slides uploaded",
+   "state": "open"
+  },
+  {
+   "date": "2027-02-09",
+   "title": "Ready",
+   "test": "85% or more twice in a row",
+   "state": "open"
+  }
+ ],
+ "weak": [],
+ "log": [
+  {
+   "date": "2026-12-22",
+   "text": "Plan reset to start from zero. Monitor launched."
+  }
+ ],
+ "tasks": [
+  {
+   "id": "ADE-P1",
+   "course": "ADE",
+   "group": "P",
+   "title": "Proof techniques and induction",
+   "hours": 4,
+   "due": "2026-12-24",
+   "level": 0
+  },
+  {
+   "id": "ADE-P2",
+   "course": "ADE",
+   "group": "P",
+   "title": "Big-O and recurrences",
+   "hours": 4,
+   "due": "2026-12-26",
+   "level": 0
+  },
+  {
+   "id": "ADE-P3",
+   "course": "ADE",
+   "group": "P",
+   "title": "Graph basics and pseudocode",
+   "hours": 3,
+   "due": "2026-12-27",
+   "level": 0
+  },
+  {
+   "id": "ADE-T1",
+   "course": "ADE",
+   "group": "T",
+   "title": "Stable matching",
+   "hours": 5,
+   "due": "2026-12-28",
+   "level": 0
+  },
+  {
+   "id": "ADE-T2",
+   "course": "ADE",
+   "group": "T",
+   "title": "Greedy algorithms",
+   "hours": 5,
+   "due": "2026-12-29",
+   "level": 0
+  },
+  {
+   "id": "ADE-T3",
+   "course": "ADE",
+   "group": "T",
+   "title": "Recursive algorithm analysis",
+   "hours": 4,
+   "due": "2026-12-30",
+   "level": 0
+  },
+  {
+   "id": "ADE-T4",
+   "course": "ADE",
+   "group": "T",
+   "title": "Divide and conquer",
+   "hours": 5,
+   "due": "2026-12-31",
+   "level": 0
+  },
+  {
+   "id": "ADE-T5",
+   "course": "ADE",
+   "group": "T",
+   "title": "Sorting",
+   "hours": 4,
+   "due": "2027-01-02",
+   "level": 0
+  },
+  {
+   "id": "ADE-T6",
+   "course": "ADE",
+   "group": "T",
+   "title": "Dictionaries and search",
+   "hours": 6,
+   "due": "2027-01-04",
+   "level": 0
+  },
+  {
+   "id": "ADE-T7",
+   "course": "ADE",
+   "group": "T",
+   "title": "LCA and range minimum",
+   "hours": 5,
+   "due": "2027-01-06",
+   "level": 0
+  },
+  {
+   "id": "ADE-T8",
+   "course": "ADE",
+   "group": "T",
+   "title": "Dynamic programming on strings",
+   "hours": 7,
+   "due": "2027-01-08",
+   "level": 0
+  },
+  {
+   "id": "ADE-T9",
+   "course": "ADE",
+   "group": "T",
+   "title": "BFS and DFS",
+   "hours": 5,
+   "due": "2027-01-10",
+   "level": 0
+  },
+  {
+   "id": "ADE-T10",
+   "course": "ADE",
+   "group": "T",
+   "title": "Shortest paths and tree DP",
+   "hours": 7,
+   "due": "2027-01-12",
+   "level": 0
+  },
+  {
+   "id": "ADE-T11",
+   "course": "ADE",
+   "group": "T",
+   "title": "Maximum flow",
+   "hours": 7,
+   "due": "2027-01-15",
+   "level": 0
+  },
+  {
+   "id": "ADE-T12",
+   "course": "ADE",
+   "group": "T",
+   "title": "Bipartite matching",
+   "hours": 5,
+   "due": "2027-01-17",
+   "level": 0
+  },
+  {
+   "id": "ADE-T13",
+   "course": "ADE",
+   "group": "T",
+   "title": "Reductions",
+   "hours": 6,
+   "due": "2027-01-19",
+   "level": 0
+  },
+  {
+   "id": "ADE-T14",
+   "course": "ADE",
+   "group": "T",
+   "title": "ER model, relational algebra, SQL",
+   "hours": 9,
+   "due": "2027-01-22",
+   "level": 0
+  },
+  {
+   "id": "ADE-T15",
+   "course": "ADE",
+   "group": "T",
+   "title": "Data mining and ML basics",
+   "hours": 5,
+   "due": "2027-01-24",
+   "level": 0
+  },
+  {
+   "id": "ADE-T16",
+   "course": "ADE",
+   "group": "T",
+   "title": "Data profiling and cleaning",
+   "hours": 5,
+   "due": "2027-01-27",
+   "level": 0
+  },
+  {
+   "id": "ADE-T17",
+   "course": "ADE",
+   "group": "T",
+   "title": "String matching",
+   "hours": 4,
+   "due": "2027-01-29",
+   "level": 0
+  },
+  {
+   "id": "ADE-T18",
+   "course": "ADE",
+   "group": "T",
+   "title": "Schema and entity matching",
+   "hours": 6,
+   "due": "2027-02-02",
+   "level": 0
+  },
+  {
+   "id": "ADE-T19",
+   "course": "ADE",
+   "group": "T",
+   "title": "Data integration and synthesis",
+   "hours": 5,
+   "due": "2027-02-05",
+   "level": 0
+  },
+  {
+   "id": "ADE-M1",
+   "course": "ADE",
+   "group": "M",
+   "title": "Mock 1: algorithms",
+   "hours": 5,
+   "due": "2027-01-17",
+   "level": 0
+  },
+  {
+   "id": "ADE-M2",
+   "course": "ADE",
+   "group": "M",
+   "title": "Mock 2: both halves",
+   "hours": 5,
+   "due": "2027-01-30",
+   "level": 0
+  },
+  {
+   "id": "ADE-M3",
+   "course": "ADE",
+   "group": "M",
+   "title": "Mock 3: both halves",
+   "hours": 6,
+   "due": "2027-02-06",
+   "level": 0
+  },
+  {
+   "id": "ADE-M4",
+   "course": "ADE",
+   "group": "M",
+   "title": "Mock 4: full exam conditions",
+   "hours": 6,
+   "due": "2027-02-09",
+   "level": 0
+  },
+  {
+   "id": "ADE-M5",
+   "course": "ADE",
+   "group": "M",
+   "title": "Weak-spot revision",
+   "hours": 14,
+   "due": "2027-02-10",
+   "level": 0
+  },
+  {
+   "id": "MMDS-P1",
+   "course": "MMDS",
+   "group": "P",
+   "title": "Vectors, matrices, inner products",
+   "hours": 5,
+   "due": "2026-12-24",
+   "level": 0
+  },
+  {
+   "id": "MMDS-P2",
+   "course": "MMDS",
+   "group": "P",
+   "title": "Eigenvalues and spectral theorem",
+   "hours": 5,
+   "due": "2026-12-26",
+   "level": 0
+  },
+  {
+   "id": "MMDS-P3",
+   "course": "MMDS",
+   "group": "P",
+   "title": "Gradients, Hessians, covariance",
+   "hours": 4,
+   "due": "2026-12-27",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T1",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Orthogonal projections",
+   "hours": 7,
+   "due": "2026-12-30",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T2",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Principal component analysis",
+   "hours": 9,
+   "due": "2027-01-02",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T3",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Singular value decomposition",
+   "hours": 10,
+   "due": "2027-01-06",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T4",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Affine least squares",
+   "hours": 6,
+   "due": "2027-01-08",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T5",
+   "course": "MMDS",
+   "group": "T",
+   "title": "General bases and pseudoinverse",
+   "hours": 9,
+   "due": "2027-01-11",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T6",
+   "course": "MMDS",
+   "group": "T",
+   "title": "QR and practical aspects",
+   "hours": 5,
+   "due": "2027-01-13",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T7",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Convex functions",
+   "hours": 8,
+   "due": "2027-01-16",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T8",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Gradient descent",
+   "hours": 8,
+   "due": "2027-01-19",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T9",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Subgradient descent",
+   "hours": 7,
+   "due": "2027-01-26",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T10",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Stochastic gradient descent",
+   "hours": 7,
+   "due": "2027-01-29",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T11",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Hard-margin SVM",
+   "hours": 7,
+   "due": "2027-02-01",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T12",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Soft-margin SVM",
+   "hours": 7,
+   "due": "2027-02-03",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T13",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Kernel methods",
+   "hours": 8,
+   "due": "2027-02-06",
+   "level": 0
+  },
+  {
+   "id": "MMDS-T14",
+   "course": "MMDS",
+   "group": "T",
+   "title": "Multiclass problems",
+   "hours": 3,
+   "due": "2027-02-06",
+   "level": 0
+  },
+  {
+   "id": "MMDS-M1",
+   "course": "MMDS",
+   "group": "M",
+   "title": "Mock 1: chapters 1 and 2",
+   "hours": 5,
+   "due": "2027-01-24",
+   "level": 0
+  },
+  {
+   "id": "MMDS-M2",
+   "course": "MMDS",
+   "group": "M",
+   "title": "Mock 2: chapters 1 to 3",
+   "hours": 5,
+   "due": "2027-01-31",
+   "level": 0
+  },
+  {
+   "id": "MMDS-M3",
+   "course": "MMDS",
+   "group": "M",
+   "title": "Mock 3: full scope",
+   "hours": 6,
+   "due": "2027-02-07",
+   "level": 0
+  },
+  {
+   "id": "MMDS-M4",
+   "course": "MMDS",
+   "group": "M",
+   "title": "Mock 4: full exam conditions",
+   "hours": 7,
+   "due": "2027-02-13",
+   "level": 0
+  },
+  {
+   "id": "MMDS-M5",
+   "course": "MMDS",
+   "group": "M",
+   "title": "Weak-spot revision",
+   "hours": 14,
+   "due": "2027-02-15",
+   "level": 0
+  },
+  {
+   "id": "SEM-S1",
+   "course": "SEM",
+   "group": "S",
+   "title": "Research questions and criteria",
+   "hours": 4,
+   "due": "2026-12-24",
+   "level": 0
+  },
+  {
+   "id": "SEM-S2",
+   "course": "SEM",
+   "group": "S",
+   "title": "Search log in three databases",
+   "hours": 7,
+   "due": "2026-12-28",
+   "level": 0
+  },
+  {
+   "id": "SEM-S3",
+   "course": "SEM",
+   "group": "S",
+   "title": "Screen to about 35 papers",
+   "hours": 7,
+   "due": "2027-01-03",
+   "level": 0
+  },
+  {
+   "id": "SEM-S4",
+   "course": "SEM",
+   "group": "S",
+   "title": "Read and extract first 12 papers",
+   "hours": 14,
+   "due": "2027-01-08",
+   "level": 0
+  },
+  {
+   "id": "SEM-S5",
+   "course": "SEM",
+   "group": "S",
+   "title": "Supervisor meeting",
+   "hours": 2,
+   "due": "2027-01-11",
+   "level": 0
+  },
+  {
+   "id": "SEM-S6",
+   "course": "SEM",
+   "group": "S",
+   "title": "Read and extract 25+ papers",
+   "hours": 15,
+   "due": "2027-01-20",
+   "level": 0
+  },
+  {
+   "id": "SEM-S7",
+   "course": "SEM",
+   "group": "S",
+   "title": "Comparison tables and mind map",
+   "hours": 8,
+   "due": "2027-01-22",
+   "level": 0
+  },
+  {
+   "id": "SEM-S8",
+   "course": "SEM",
+   "group": "S",
+   "title": "Slides, first version",
+   "hours": 9,
+   "due": "2027-01-26",
+   "level": 0
+  },
+  {
+   "id": "SEM-S9",
+   "course": "SEM",
+   "group": "S",
+   "title": "Three timed rehearsals",
+   "hours": 6,
+   "due": "2027-01-28",
+   "level": 0
+  },
+  {
+   "id": "SEM-S10",
+   "course": "SEM",
+   "group": "S",
+   "title": "Upload slides",
+   "hours": 1,
+   "due": "2027-01-30",
+   "level": 0
+  },
+  {
+   "id": "SEM-S11",
+   "course": "SEM",
+   "group": "S",
+   "title": "Give the talk",
+   "hours": 3,
+   "due": "2027-02-01",
+   "level": 0
+  },
+  {
+   "id": "SEM-S12",
+   "course": "SEM",
+   "group": "S",
+   "title": "My own full draft",
+   "hours": 26,
+   "due": "2027-02-20",
+   "level": 0
+  },
+  {
+   "id": "SEM-S13",
+   "course": "SEM",
+   "group": "S",
+   "title": "Citation and claim audit",
+   "hours": 7,
+   "due": "2027-02-24",
+   "level": 0
+  },
+  {
+   "id": "SEM-S14",
+   "course": "SEM",
+   "group": "S",
+   "title": "Submit the ZIP",
+   "hours": 3,
+   "due": "2027-02-27",
+   "level": 0
+  },
+  {
+   "id": "ADMIN-A1",
+   "course": "ADMIN",
+   "group": "A",
+   "title": "eduVPN installed and tested",
+   "hours": 0.5,
+   "due": "2026-12-23",
+   "level": 0
+  },
+  {
+   "id": "ADMIN-A2",
+   "course": "ADMIN",
+   "group": "A",
+   "title": "Exam aids and format confirmed",
+   "hours": 0.5,
+   "due": "2027-01-08",
+   "level": 0
+  },
+  {
+   "id": "ADMIN-A3",
+   "course": "ADMIN",
+   "group": "A",
+   "title": "Semester fee paid",
+   "hours": 0.5,
+   "due": "2027-01-15",
+   "level": 0
+  },
+  {
+   "id": "ADMIN-A4",
+   "course": "ADMIN",
+   "group": "A",
+   "title": "Maths exam date and room confirmed",
+   "hours": 0.5,
+   "due": "2027-01-22",
+   "level": 0
+  }
+ ]
+}
